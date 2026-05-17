@@ -15,17 +15,17 @@ export function Logo({
 }: LogoProps) {
   const dark = variant === "onDark";
   const sizes = {
-    sm: "h-14 w-[67px]",
-    md: "h-[4.75rem] w-[91px]",
-    lg: "h-28 w-[134px]",
+    sm: "h-14 w-14",
+    md: "h-[4.75rem] w-[4.75rem]",
+    lg: "h-28 w-28",
   } as const;
 
   return (
     <Image
       src="/logo.svg"
       alt="Islam La Lumière d’Haïti"
-      width={240}
-      height={200}
+      width={520}
+      height={520}
       className={cn(
         "block object-contain",
         sizes[size],
