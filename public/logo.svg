@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 72" role="img" aria-labelledby="title desc">
+  <title>Islam Limyè Ayiti</title>
+  <desc>Blue and red open-book logo with the Islam Limyè Ayiti wordmark.</desc>
+  <g transform="translate(4 7)">
+    <path d="M38 16 C26 6 15 5 6 9 v31 c11-4 21-1 32 9 c11-10 21-13 32-9 V9 c-9-4-20-3-32 7Z" fill="#0B2E8A"/>
+    <path d="M10 15 c9-2 17 1 28 9 v20 c-10-7-18-10-28-8Z" fill="#FFFFFF" opacity=".92"/>
+    <path d="M66 15 c-9-2-17 1-28 9 v20 c10-7 18-10 28-8Z" fill="#FFFFFF" opacity=".92"/>
+    <path d="M6 41 c11-4 21-1 32 8 c11-9 21-12 32-8 v7 c-11-3-21 0-32 8 c-11-8-21-11-32-8Z" fill="#D61F2C"/>
+    <path d="M20 12 v-5 h5 v5 h6 v9 H14 v-9Z" fill="#0B2E8A"/>
+    <path d="M45 12 v-5 h5 v5 h6 v9 H39 v-9Z" fill="#0B2E8A"/>
+    <path d="M29 9 V3 h4 v6 M54 9 V3 h4 v6" stroke="#0B2E8A" stroke-linecap="round" stroke-width="2"/>
+  </g>
+  <g font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-weight="800">
+    <text x="96" y="31" fill="#0B2E8A" font-size="28" letter-spacing="0">ISLAM</text>
+    <text x="96" y="52" fill="#D61F2C" font-size="15" letter-spacing=".6">LIMYÈ AYITI</text>
+  </g>
+</svg>

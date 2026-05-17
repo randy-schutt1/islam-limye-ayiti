@@ -1,0 +1,77 @@
+.ti-editor .ProseMirror {
+  outline: none;
+  min-height: 320px;
+  color: rgb(20 24 32);
+  font-size: 15px;
+  line-height: 1.7;
+}
+.ti-editor .ProseMirror p {
+  margin: 0 0 0.85em;
+}
+.ti-editor .ProseMirror h2 {
+  font-family: var(--font-display, ui-serif, Georgia, serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 1.5em 0 0.5em;
+  color: #0B2E8A;
+}
+.ti-editor .ProseMirror h3 {
+  font-family: var(--font-display, ui-serif, Georgia, serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 1.25em 0 0.4em;
+  color: #0B2E8A;
+}
+.ti-editor .ProseMirror h4 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 1em 0 0.4em;
+  color: rgb(20 24 32);
+}
+.ti-editor .ProseMirror ul,
+.ti-editor .ProseMirror ol {
+  margin: 0 0 1em 1.4em;
+}
+.ti-editor .ProseMirror ul { list-style: disc; }
+.ti-editor .ProseMirror ol { list-style: decimal; }
+.ti-editor .ProseMirror li { margin: 0.25em 0; }
+.ti-editor .ProseMirror blockquote {
+  border-left: 3px solid rgba(11, 46, 138, 0.3);
+  padding-left: 1em;
+  color: rgb(82 93 110);
+  font-style: italic;
+  margin: 0 0 1em;
+}
+.ti-editor .ProseMirror code {
+  background: rgba(11, 46, 138, 0.06);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-size: 0.92em;
+}
+.ti-editor .ProseMirror pre,
+.ti-editor .ProseMirror .ti-codeblock {
+  background: rgb(245 240 230);
+  border: 1px solid rgba(11, 46, 138, 0.12);
+  border-radius: 10px;
+  padding: 0.85em 1em;
+  margin: 0 0 1em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
+  color: rgb(56 66 84);
+  white-space: pre-wrap;
+}
+.ti-editor .ProseMirror a {
+  color: #0B2E8A;
+  text-decoration: underline;
+}
+.ti-editor .ProseMirror img {
+  max-width: 100%;
+  height: auto;
+}
+.ti-editor .ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: rgb(160 168 184);
+  pointer-events: none;
+  height: 0;
+}

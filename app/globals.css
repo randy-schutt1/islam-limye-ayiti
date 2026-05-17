@@ -1,0 +1,110 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  /* Brand — Royal blue (primary) */
+  --color-royal-50: #eef2fb;
+  --color-royal-100: #d6def2;
+  --color-royal-600: #0b2e8a;
+  --color-royal-700: #082369;
+  --color-royal-900: #04153f;
+  --color-royal: #0b2e8a;
+
+  /* Brand — Crimson (Haitian flag accent) */
+  --color-crimson-50: #fcebec;
+  --color-crimson-600: #d61f2c;
+  --color-crimson-700: #a3171f;
+  --color-crimson: #d61f2c;
+
+  /* Neutrals */
+  --color-cream: #f8f4ed;
+  --color-sand: #efe7da;
+  --color-ink: #1a1a1a;
+  --color-muted: #5b5b5b;
+
+  /* Accents */
+  --color-gold: #d4a548;
+  --color-gold-600: #b58a33;
+  --color-sage: #567a5b;
+  --color-sage-600: #3f5b43;
+
+  /* Surface tokens (used by shadcn primitives) */
+  --color-background: #ffffff;
+  --color-foreground: var(--color-ink);
+  --color-card: var(--color-sand);
+  --color-card-foreground: var(--color-ink);
+  --color-primary: var(--color-royal);
+  --color-primary-foreground: #ffffff;
+  --color-secondary: var(--color-sand);
+  --color-secondary-foreground: var(--color-ink);
+  --color-muted-bg: var(--color-sand);
+  --color-muted-foreground: var(--color-muted);
+  --color-accent: var(--color-gold);
+  --color-accent-foreground: var(--color-ink);
+  --color-destructive: var(--color-crimson);
+  --color-destructive-foreground: #ffffff;
+  --color-border: rgba(11, 46, 138, 0.12);
+  --color-input: rgba(11, 46, 138, 0.12);
+  --color-ring: var(--color-royal);
+
+  /* Fonts */
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+
+  /* Radius */
+  --radius: 1rem;
+
+  /* Shadow */
+  --shadow-soft: 0 4px 24px -8px rgba(11, 46, 138, 0.08);
+}
+
+html,
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  top: 0 !important;
+}
+
+.goog-te-banner-frame,
+.goog-te-balloon-frame,
+#goog-gt-tt,
+.goog-tooltip,
+.goog-tooltip:hover,
+.goog-te-gadget {
+  display: none !important;
+}
+
+body > .skiptranslate {
+  display: none !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  letter-spacing: 0;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-royal);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.ayah-quote p:first-child {
+  direction: rtl;
+  font-size: 1.55rem;
+  line-height: 2.35rem;
+}
+
+.ayah-quote p + p {
+  margin-top: 0.85rem;
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  font-weight: 800;
+  line-height: 1.75rem;
+}
