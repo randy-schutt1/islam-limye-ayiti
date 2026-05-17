@@ -5,7 +5,7 @@ import { FOOTER_NAV, SITE_TAGLINE } from "@/lib/constants";
 
 export function SiteFooter() {
   return (
-    <footer className="mt-24 border-t border-royal/10 bg-sand/60">
+    <footer className="border-t border-royal/10 bg-sand/60">
       <div className="mx-auto grid max-w-6xl gap-10 px-6 py-16 md:grid-cols-3">
         <div className="space-y-4">
           <Logo variant="onLight" size="md" />
