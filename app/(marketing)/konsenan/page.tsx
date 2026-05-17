@@ -16,7 +16,7 @@ export default function AboutPage() {
           Konsènan
         </p>
         <h1 className="font-display text-4xl tracking-tight text-ink md:text-5xl">
-          Pousiv lapè, pa diskou.
+          Pousuiv lapè, pa diskou.
         </h1>
       </header>
 

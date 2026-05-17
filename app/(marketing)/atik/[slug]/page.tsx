@@ -18,6 +18,7 @@ import { ArticleAside } from "@/components/article/article-aside";
 import { getCurrentUserId } from "@/lib/auth";
 import { getArticleCoverImage } from "@/lib/image-assets";
 import { formatDateHt } from "@/lib/date";
+import { SITE } from "@/lib/seo";
 
 export async function generateMetadata({
   params,
@@ -63,6 +64,8 @@ export default async function ArticlePage({
     ? { src: article.cover_image_url, alt: article.title_ht }
     : getArticleCoverImage(article.slug, article.category_slug);
   const date = formatDateHt(article.published_at);
+  const articleUrl = `${SITE.url}/atik/${article.slug}`;
+  const shareText = `${article.title_ht} — ${articleUrl}`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -126,14 +129,38 @@ export default async function ArticlePage({
                   Pataje atik sa a
                 </h2>
                 <div className="mt-4 flex gap-3">
-                  {["f", "w", "x", "↗"].map((label) => (
-                    <span
-                      key={label}
+                  {[
+                    {
+                      label: "f",
+                      href: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(articleUrl)}`,
+                      name: "Pataje sou Facebook",
+                    },
+                    {
+                      label: "w",
+                      href: `https://wa.me/?text=${encodeURIComponent(shareText)}`,
+                      name: "Pataje sou WhatsApp",
+                    },
+                    {
+                      label: "x",
+                      href: `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}`,
+                      name: "Pataje sou X",
+                    },
+                    {
+                      label: "↗",
+                      href: articleUrl,
+                      name: "Louvri lyen atik la",
+                    },
+                  ].map((item) => (
+                    <a
+                      key={item.name}
+                      href={item.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label={item.name}
                       className="grid h-9 w-9 place-items-center rounded-full bg-royal text-sm font-extrabold text-white"
-                      aria-hidden
                     >
-                      {label}
-                    </span>
+                      {item.label}
+                    </a>
                   ))}
                 </div>
               </div>
@@ -173,7 +200,7 @@ export default async function ArticlePage({
                 isAuthed={Boolean(userId)}
               />
               <a
-                href={`https://wa.me/?text=${encodeURIComponent(article.title_ht + " — " + (process.env.NEXT_PUBLIC_SITE_URL ?? ""))}`}
+                href={`https://wa.me/?text=${encodeURIComponent(shareText)}`}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 text-sm text-muted hover:text-royal"

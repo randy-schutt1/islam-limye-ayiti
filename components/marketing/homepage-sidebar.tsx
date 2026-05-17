@@ -9,7 +9,7 @@ export function HomepageSidebar() {
           Pare pou w pran pwochen etap la?
         </h3>
         <p className="mt-4 text-sm font-semibold leading-relaxed text-ink/80">
-          Aprann kijan pou w vin Mizilman ak sa sa vle di rejèlman.
+          Aprann kijan pou w vin Mizilman ak sa sa vle di reyèlman.
         </p>
         <Link
           href="/chemen/chemen-debitan"

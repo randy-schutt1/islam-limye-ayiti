@@ -49,14 +49,6 @@ export function SiteFooter() {
               <span aria-hidden className="inline-block h-[3px] w-10 bg-royal" />
               <span aria-hidden className="inline-block h-[3px] w-10 bg-crimson" />
               <span className="ml-2">Pou tout Ayisyen.</span>
-              <Link
-                href="/konekte"
-                aria-label="Konekte"
-                title=""
-                className="ml-3 text-[10px] text-transparent transition-colors hover:text-royal/70"
-              >
-                ·
-              </Link>
             </div>
           </div>
         </div>

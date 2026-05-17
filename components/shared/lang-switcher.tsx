@@ -7,6 +7,15 @@ import { SITE_LANGS, useSiteLanguage } from "./language-control";
 export function LangSwitcher() {
   const { lang, changeLanguage } = useSiteLanguage();
 
+  if (SITE_LANGS.length === 1) {
+    return (
+      <div className="notranslate flex items-center gap-2 text-xs text-muted">
+        <Globe className="h-3.5 w-3.5" aria-hidden />
+        <span translate="no">HT</span>
+      </div>
+    );
+  }
+
   return (
     <div className="notranslate flex items-center gap-2 text-xs text-muted">
       <Globe className="h-3.5 w-3.5" aria-hidden />

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
+import { SITE_URL } from "@/lib/seo";
 import "./globals.css";
 
 const inter = Inter({
@@ -21,9 +22,7 @@ export const metadata: Metadata = {
   },
   description:
     "Yon espas kalm pou aprann sou Izlam, an kreyòl, san presyon.",
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"
-  ),
+  metadataBase: new URL(SITE_URL),
 };
 
 export default function RootLayout({

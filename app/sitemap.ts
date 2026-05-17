@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 import { getArticles, getLearningPaths } from "@/lib/content";
+import { SITE_URL } from "@/lib/seo";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const base = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+  const base = SITE_URL;
   const [articles, paths] = await Promise.all([
     getArticles(),
     getLearningPaths(),

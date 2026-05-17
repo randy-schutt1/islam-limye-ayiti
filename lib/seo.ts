@@ -1,8 +1,17 @@
 import type { Metadata } from "next";
 
 const SITE_NAME = "Islam Limyè Ayiti";
-const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const DEFAULT_SITE_URL = "https://islam-limye-ayiti.vercel.app";
+const configuredSiteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL ?? DEFAULT_SITE_URL
+).replace(/\/$/, "");
+const isLocalSiteUrl = /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i.test(
+  configuredSiteUrl
+);
+export const SITE_URL =
+  process.env.NODE_ENV === "production" && isLocalSiteUrl
+    ? DEFAULT_SITE_URL
+    : configuredSiteUrl;
 
 export function buildMetadata(opts: {
   title?: string;

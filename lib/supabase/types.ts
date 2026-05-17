@@ -95,6 +95,12 @@ export type Database = {
         answered_at: string | null;
         created_at: string;
       }>;
+      newsletter_signups: Row<{
+        id: string;
+        email: string;
+        name: string | null;
+        created_at: string;
+      }>;
       faq_items: Row<{
         id: string;
         question_ht: string;

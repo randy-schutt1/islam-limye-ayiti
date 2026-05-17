@@ -3,7 +3,17 @@ import { getCategories, getFaqItems } from "@/lib/content";
 import { FaqList } from "@/components/marketing/faq-list";
 import { Button } from "@/components/ui/button";
 import { buildMetadata } from "@/lib/seo";
-import { BookOpen, Download, Sparkles } from "lucide-react";
+import { NewsletterForm } from "@/components/forms/newsletter-form";
+import {
+  BookOpen,
+  Download,
+  ExternalLink,
+  Mail,
+  MapPin,
+  PlayCircle,
+  Search,
+  Sparkles,
+} from "lucide-react";
 
 export const metadata = buildMetadata({
   title: "Resous",
@@ -52,6 +62,99 @@ export default async function ResousPage() {
       <section className="bg-sand/40">
         <div className="mx-auto max-w-6xl px-6 py-16 md:py-20">
           <div className="grid gap-6 md:grid-cols-2">
+            <article className="rounded-lg border border-royal/10 bg-white p-7 shadow-[0_10px_26px_-24px_rgba(11,46,138,0.5)] md:col-span-2">
+              <span className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-md bg-crimson/10 text-crimson">
+                <Mail className="h-5 w-5" aria-hidden />
+              </span>
+              <h3 className="font-display text-2xl font-extrabold text-royal-900">
+                Resevwa nouvèl ak evènman kominote a
+              </h3>
+              <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+                Antre imèl ou pou nou ka voye nouvo atik, klas, evènman,
+                resous pou pataje, ak opòtinite pou konekte ak lòt Ayisyen k
+                ap aprann sou Izlam.
+              </p>
+              <div className="mt-6">
+                <NewsletterForm />
+              </div>
+            </article>
+
+            <article className="rounded-lg border border-royal/10 bg-white p-7 shadow-[0_10px_26px_-24px_rgba(11,46,138,0.5)]">
+              <span className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-md bg-royal/8 text-royal">
+                <MapPin className="h-5 w-5" aria-hidden />
+              </span>
+              <h3 className="font-display text-xl font-extrabold text-royal-900">
+                Jwenn yon moske toupre ou
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                Antre adrès ou sou Google Maps pou jwenn moske ki pi pre w.
+                Lè sa posib, rele moske a pou konfime lè lapriyè, klas, ak
+                sèvis pou nouvo vizitè.
+              </p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <Button asChild>
+                  <a
+                    href="https://www.google.com/maps/search/mosque+near+me"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <Search className="h-4 w-4" aria-hidden />
+                    Chèche toupre mwen
+                  </a>
+                </Button>
+                <Button asChild variant="secondary">
+                  <a
+                    href="https://www.google.com/maps/search/masjid+near+me"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <ExternalLink className="h-4 w-4" aria-hidden />
+                    Louvri Maps
+                  </a>
+                </Button>
+              </div>
+            </article>
+
+            <article className="rounded-lg border border-royal/10 bg-white p-7 shadow-[0_10px_26px_-24px_rgba(11,46,138,0.5)]">
+              <span className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-md bg-crimson/10 text-crimson">
+                <PlayCircle className="h-5 w-5" aria-hidden />
+              </span>
+              <h3 className="font-display text-xl font-extrabold text-royal-900">
+                Videyo pou aprann pi fasil
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                Kòmanse ak videyo kout sou fondasyon Izlam, Shahada, lapriyè,
+                ak kesyon moun poze souvan. Ekip la ka ajoute lis videyo
+                kreyòl espesyal lè yo verifye sous yo.
+              </p>
+              <div className="mt-5 grid gap-3">
+                <a
+                  href="https://www.youtube.com/results?search_query=what+is+islam+for+beginners"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-between gap-3 rounded-md border border-royal/10 px-4 py-3 text-sm font-extrabold text-royal-900 transition hover:border-royal/30 hover:text-royal"
+                >
+                  Kisa Izlam ye? <ExternalLink className="h-4 w-4" />
+                </a>
+                <a
+                  href="https://www.youtube.com/results?search_query=how+to+pray+salah+for+beginners"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-between gap-3 rounded-md border border-royal/10 px-4 py-3 text-sm font-extrabold text-royal-900 transition hover:border-royal/30 hover:text-royal"
+                >
+                  Kijan pou aprann salat <ExternalLink className="h-4 w-4" />
+                </a>
+                <a
+                  href="https://www.youtube.com/results?search_query=islam+in+haitian+creole"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-between gap-3 rounded-md border border-royal/10 px-4 py-3 text-sm font-extrabold text-royal-900 transition hover:border-royal/30 hover:text-royal"
+                >
+                  Chèche videyo an kreyòl <ExternalLink className="h-4 w-4" />
+                </a>
+              </div>
+            </article>
+
             <article className="rounded-2xl border border-royal/10 bg-white p-7">
               <span className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-royal/8 text-royal">
                 <BookOpen className="h-5 w-5" />
@@ -64,11 +167,11 @@ export default async function ResousPage() {
                 <em> Salat</em>, <em>Zakat</em>, <em>Shahada</em> — ak yon ti
                 eksplikasyon pou chak.
               </p>
-              <Button asChild variant="secondary" className="mt-5" disabled>
-                <span>
+              <Button asChild variant="secondary" className="mt-5">
+                <Link href="/poze-kesyon">
                   <Sparkles className="h-4 w-4" />
-                  Vini byento
-                </span>
+                  Mande glosè a
+                </Link>
               </Button>
             </article>
 
@@ -83,11 +186,11 @@ export default async function ResousPage() {
                 Bwochi kout an PDF, ak ti gid pou debitan. Ou ka pataje yo ak
                 fanmi ou san koneksyon entènèt.
               </p>
-              <Button asChild variant="secondary" className="mt-5" disabled>
-                <span>
+              <Button asChild variant="secondary" className="mt-5">
+                <Link href="/poze-kesyon">
                   <Sparkles className="h-4 w-4" />
-                  Vini byento
-                </span>
+                  Mande pake PDF la
+                </Link>
               </Button>
             </article>
           </div>
