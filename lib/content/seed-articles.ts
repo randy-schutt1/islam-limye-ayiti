@@ -281,7 +281,7 @@ export const seedArticles: Article[] = [
     body_ht: articleBody([
       "> Nou pa meprize moun. Nou pa pase fanmi nou nan betiz. Men nou dwe pale klè sou Tawhid ak sou danje asosye lòt bagay ak Allah.",
       "## Entwodiksyon",
-      "Nan Ayiti, anpil moun grandi toupre Vodou, menm si yo pa pratike li dirèkteman. Gen fanmi, istwa, mizik, pè, tradisyon, ak eksperyans ki melanje nan sijè sa a. Se poutèt sa nou pale ak anpil respè. Moun gen diyite. Men tout pratik pa menm devan Allah.",
+      "Nan Ayiti, anpil moun grandi toupre Vodou, menm si yo pa pratike li dirèkteman. Gen fanmi, istwa, pè, tradisyon, ak eksperyans ki melanje nan sijè sa a. Se poutèt sa nou pale ak anpil respè. Moun gen diyite. Men tout pratik pa menm devan Allah.",
       "Izlam rele moun soti nan tout fòm depandans espirityèl ki pa pou Allah. Li pa fè sa pou kraze pèp la; li fè sa pou libere kè a. Yon moun pa bezwen pè lwa, zanj, mò, maji, madichon, oswa pouvwa kache plis pase Allah. Allah se Rabb tout bagay.",
       "## Diferans fondamantal la",
       "Vodou gen sèvis bay lwa ak lespri. Izlam di adorasyon, lapriyè, sakrifis, krent espirityèl, ak konfyans dènye yo se pou Allah sèlman. Sa se pa yon ti diferans; se rasin relijyon an.",
