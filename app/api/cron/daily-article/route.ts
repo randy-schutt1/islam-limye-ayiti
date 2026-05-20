@@ -162,7 +162,8 @@ export async function GET(req: Request) {
       excerpt_ht: generated.excerpt_ht,
       body_ht: generated.body_ht,
       reading_time_min: generated.reading_time_min,
-      status: "published",
+      // Saved as draft so you can review in /admin/atik before it goes live.
+      status: "draft",
       published_at: iso,
       author: "Editè (otomatik)",
     };
@@ -176,7 +177,7 @@ export async function GET(req: Request) {
       branch: GH_BRANCH,
       path,
       content,
-      message: `Daily article: ${generated.title_ht} (${date})`,
+      message: `Daily draft: ${generated.title_ht} (${date})`,
     });
 
     return NextResponse.json({
