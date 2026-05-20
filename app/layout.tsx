@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import { SITE_URL } from "@/lib/seo";
 import "./globals.css";
@@ -34,12 +33,8 @@ export default function RootLayout({
   return (
     <html
       lang="ht"
-      translate="no"
-      className={`${inter.variable} ${jakarta.variable} notranslate h-full antialiased`}
+      className={`${inter.variable} ${jakarta.variable} h-full antialiased`}
     >
-      <head>
-        <meta name="google" content="notranslate" />
-      </head>
       <body className="min-h-full flex flex-col overflow-x-hidden bg-white text-ink">
         <a
           href="#main"
@@ -48,12 +43,6 @@ export default function RootLayout({
           Ale dirèkteman nan kontni an
         </a>
         {children}
-        <Link
-          href="/konekte"
-          aria-label="Admin"
-          tabIndex={-1}
-          className="fixed bottom-1 right-1 z-50 h-4 w-4 rounded-full opacity-0"
-        />
       </body>
     </html>
   );
