@@ -21,13 +21,20 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "invalid" }, { status: 400 });
   }
 
-  // Fire-and-forget email notification (we don't want a Resend hiccup to
-  // surface as a form-submit failure to the user).
-  void sendQuestionNotification({
-    body: parsed.body,
-    category_slug: parsed.category_slug || null,
-    reply_email: parsed.reply_email || null,
-  }).catch((err) => console.error("[question] notify failed", err));
+  // Await the notification so the serverless function stays alive long enough
+  // for Resend's HTTP call to complete. Fire-and-forget was getting killed when
+  // the response returned. Wrapped in try/catch so a Resend hiccup never breaks
+  // the form-submit UX.
+  try {
+    const notifyResult = await sendQuestionNotification({
+      body: parsed.body,
+      category_slug: parsed.category_slug || null,
+      reply_email: parsed.reply_email || null,
+    });
+    console.info("[question] notify result", notifyResult);
+  } catch (err) {
+    console.error("[question] notify failed", err);
+  }
 
   if (!isSupabaseConfigured) {
     // Seed-only mode: log to server console; UI shows success either way.
