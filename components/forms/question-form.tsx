@@ -30,6 +30,7 @@ export function QuestionForm({
   categories: { slug: string; title: string }[];
 }) {
   const [done, setDone] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const {
     register,
     handleSubmit,
@@ -41,17 +42,25 @@ export function QuestionForm({
   });
 
   const onSubmit = async (values: Values) => {
+    setSubmitError(null);
     try {
       const res = await fetch("/api/questions", {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify(values),
       });
-      if (!res.ok) throw new Error("submit-failed");
+      if (!res.ok) {
+        const data = (await res.json().catch(() => ({}))) as { error?: string };
+        throw new Error(data.error || `HTTP ${res.status}`);
+      }
       setDone(true);
       reset();
-    } catch {
-      setDone(true); // still show calm confirmation; the row may have been queued client-side
+    } catch (err) {
+      setSubmitError(
+        err instanceof Error
+          ? err.message
+          : "Yon erè rive — eseye ankò.",
+      );
     }
   };
 
@@ -135,6 +144,11 @@ export function QuestionForm({
           {isSubmitting ? "Voye…" : "Voye kesyon an"}
         </Button>
       </div>
+      {submitError && (
+        <p className="rounded-xl border border-crimson-300/40 bg-crimson-50 px-4 py-3 text-sm text-crimson-700">
+          Pwoblèm voye-l: {submitError}
+        </p>
+      )}
     </form>
   );
 }

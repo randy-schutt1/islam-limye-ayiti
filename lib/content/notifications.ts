@@ -165,6 +165,14 @@ export async function sendQuestionNotification(opts: {
     console.error("[notify] Resend send failed:", res.status, errText);
     return { sent: false, reason: `resend_${res.status}` };
   }
+  const ok = (await res.json().catch(() => ({}))) as { id?: string };
+  console.info("[notify] Resend accepted", {
+    id: ok.id,
+    to: settings.to,
+    cc: settings.cc,
+    bcc: settings.bcc,
+    from,
+  });
   return { sent: true };
 }
 

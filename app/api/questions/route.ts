@@ -10,10 +10,14 @@ const schema = z.object({
 });
 
 export async function POST(req: Request) {
+  console.info("[question] POST received", {
+    resend_configured: Boolean(process.env.RESEND_API_KEY),
+  });
   let parsed;
   try {
     parsed = schema.parse(await req.json());
-  } catch {
+  } catch (err) {
+    console.warn("[question] invalid payload", err);
     return NextResponse.json({ error: "invalid" }, { status: 400 });
   }
 
