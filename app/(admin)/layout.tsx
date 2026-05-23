@@ -11,6 +11,7 @@ const adminNav = [
   { href: "/admin/kesyon", label: "Kesyon" },
   { href: "/admin/chemen", label: "Chemen" },
   { href: "/admin/kategori", label: "Kategori" },
+  { href: "/admin/notifikasyon", label: "Notifikasyon" },
 ];
 
 export default async function AdminLayout({

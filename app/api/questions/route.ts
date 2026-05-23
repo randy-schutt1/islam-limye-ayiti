@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { isSupabaseConfigured } from "@/lib/content";
+import { sendQuestionNotification } from "@/lib/content/notifications";
 
 const schema = z.object({
   body: z.string().min(10).max(2000),
@@ -15,6 +16,14 @@ export async function POST(req: Request) {
   } catch {
     return NextResponse.json({ error: "invalid" }, { status: 400 });
   }
+
+  // Fire-and-forget email notification (we don't want a Resend hiccup to
+  // surface as a form-submit failure to the user).
+  void sendQuestionNotification({
+    body: parsed.body,
+    category_slug: parsed.category_slug || null,
+    reply_email: parsed.reply_email || null,
+  }).catch((err) => console.error("[question] notify failed", err));
 
   if (!isSupabaseConfigured) {
     // Seed-only mode: log to server console; UI shows success either way.
