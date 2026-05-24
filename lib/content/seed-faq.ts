@@ -23,7 +23,7 @@ export const seedFaq: FaqItem[] = [
     id: "faq-3",
     question_ht: "Èske fanm oblije mete hijab?",
     answer_ht:
-      "Hijab se yon kòmandman nan Izlam pou fanm Mizilman. Men, lafwa kòmanse nan kè a. Pèsonn pa ka fòse yon moun. Anpil fanm chwazi mete l ak fyète kòm yon ekspresyon lafwa yo.",
+      "Wi. Hijab se yon kòmandman Allah pou sè Mizilman ki gen laj — yon obligasyon (farḍ), pa yon sijesyon. Men li yon obligasyon ki dwe vin nan kè anvan li parèt nan kò: pèsonn pa ka fòse-l antre nan kè yon moun. Anpil sè chwazi mete-l ak fyète kòm obeyisans bay Allah ak ekspresyon lafwa yo.",
     category_slug: "hijab",
     is_featured: true,
     sort_order: 3,
@@ -50,7 +50,7 @@ export const seedFaq: FaqItem[] = [
     id: "faq-6",
     question_ht: "Èske Izlam vyolan?",
     answer_ht:
-      'Non. Pawòl "Izlam" vle di "lapè" e "soumisyon ak Bondye". Aksyon kèk moun pa reprezante relijyon an. Koran an di: "Pa gen okenn fòs nan relijyon" (2:256).',
+      'Non. Pawòl "Izlam" vle di "soumisyon bay Bondye" — e lapè rive kòm fri soumisyon an. Aksyon kèk moun pa reprezante relijyon an. Koran an di: "Pa gen okenn fòs nan relijyon" (2:256).',
     category_slug: "ere-sou-izlam",
     is_featured: true,
     sort_order: 6,
