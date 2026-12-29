@@ -53,15 +53,26 @@ def shrink_photos(doc, dpi):
                 shown = pymupdf.Rect(info["bbox"]).width / 72
                 widest[info["xref"]] = max(shown, widest.get(info["xref"], 0))
     for xref, inches in widest.items():
-        if doc.xref_get_key(xref, "Filter")[1] != "/DCTDecode":
+        kind = doc.xref_get_key(xref, "Filter")[1]
+        lossless = kind == "/FlateDecode"  # how the cover is stored
+        if kind != "/DCTDecode" and not lossless:
             continue
-        image = Image.open(io.BytesIO(doc.xref_stream_raw(xref)))
+        if lossless:
+            if doc.xref_get_key(xref, "SMask")[0] != "null":
+                continue
+            pixmap = pymupdf.Pixmap(doc, xref)
+            if pixmap.n != 3 or pixmap.alpha:
+                continue
+            image = Image.frombytes("RGB", (pixmap.width, pixmap.height), pixmap.samples)
+        else:
+            image = Image.open(io.BytesIO(doc.xref_stream_raw(xref)))
         if image.mode not in ("RGB", "L"):
             continue
-        scale = min(1, inches * dpi / image.width)
+        # The cover keeps all its pixels; only the background wash gets smaller.
+        scale = 1 if lossless else min(1, inches * dpi / image.width)
         image = image.resize((round(image.width * scale), round(image.height * scale)), Image.LANCZOS)
         data = io.BytesIO()
-        image.save(data, "JPEG", quality=72, optimize=True)
+        image.save(data, "JPEG", quality=92 if lossless else 72, optimize=True)
         if data.tell() >= len(doc.xref_stream_raw(xref)):
             continue
         doc.update_stream(xref, data.getvalue(), compress=False)
@@ -95,6 +106,10 @@ def phone_version(source, title, cover):
             if x1 > x0:
                 page.add_redact_annot(pymupdf.Rect(x0, 0, x1, 612), fill=False)
         page.apply_redactions(images=0, graphics=0)
+        # Drop pictures that belong to another panel, such as the cover.
+        for info in page.get_image_info(xrefs=True):
+            if info["xref"] and not pymupdf.Rect(info["bbox"]).intersects(clip):
+                page.delete_image(info["xref"])
         target = out.new_page(width=clip.width, height=clip.height)
         target.show_pdf_page(target.rect, single, 0, clip=clip)
     out.set_metadata({"title": title})
