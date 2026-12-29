@@ -2,7 +2,9 @@
 
 Find what Haitians really ask about Islam, and keep the queue filled.
 
-**Look at:** `engine/idea-bank.json`; posts in `lib/content/articles/` (never repeat one); the site's FAQ (`lib/content/seed-faq.ts`); questions people ask online in Creole, French and English; the Islamic calendar (Ramadan, Hajj, Ashura) and Haitian life in the coming 8 weeks.
+**Start from the listener's latest briefs** in `/mnt/project-files/haiti-briefs/` (the last 7 days): about half the new topics should answer something people are living through now. Put the brief's date in `evidence`. Facts from a brief go into a post only after the researcher has opened the source again.
+
+**Also look at:** `engine/idea-bank.json`; posts in `lib/content/articles/` (never repeat one); the site's FAQ (`lib/content/seed-faq.ts`); questions people ask online in Creole, French and English; the Islamic calendar (Ramadan, Hajj, Ashura) and Haitian life in the coming 8 weeks.
 
 **Choose topics that** answer one question a real person would type or say, can be answered inside the rules' scope, and lead to another page on the site. Prefer the question of someone curious over the question of someone who wants a debate. Mix the categories. At most 4 of the 14 may need a ruling or a hadith, so the sheikh's reading stays short.
 

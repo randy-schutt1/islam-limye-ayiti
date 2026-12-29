@@ -10,7 +10,7 @@
 3. Bible: reference only (`Jan 17:3`), and say what it is about in your own words.
 4. Never invent a source, number, quote, name or statistic. "I could not confirm this" is a good answer.
 
-**Scope.** Belief in one God, the prophets, the Quran, prayer and worship as an introduction, character, life after death, common questions. Follow the understanding of Ahl as-Sunnah wal-Jama'ah. Leave out politics and quarrels between Muslims. A question about someone's own case gets "ask a person of knowledge".
+**Scope.** Belief in one God, the prophets, the Quran, prayer and worship as an introduction, character, life after death, common questions. Follow the understanding of Ahl as-Sunnah wal-Jama'ah. Posts should show that we know life in Haiti, its politics included (owner, 2026-12-28), but they take no party's side and never tell anyone whom to support. Leave out quarrels between Muslims. A question about someone's own case gets "ask a person of knowledge".
 
 **Rulings come from Zad Academy's fiqh books first** (owner, 2026-12-28, "a primary source over the Hanbali view").
 1. Say what the Zad books say, with level and page.

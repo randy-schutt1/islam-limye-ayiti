@@ -1,10 +1,11 @@
 # Blog engine
 
-Six agents take a blog post from idea to published page. Each has one role file in `engine/roles/`, does one job, and hands a file to the next. Nothing goes live until a person has approved it.
+A listener keeps the blog close to life in Haiti, and six agents take each post from idea to published page. Each has one role file in `engine/roles/`, does one job, and hands a file to the next. Nothing goes live until a person has approved it.
 
 | # | Agent | Reads | Writes | Model tier |
 |---|---|---|---|---|
-| 1 | Topic finder | idea bank, past posts, web | `engine/topics.json` | small |
+| 0 | Listener | Haitian news, public opinion, sermons | a daily brief in the project files | mid |
+| 1 | Topic finder | briefs, idea bank, past posts, web | `engine/topics.json` | small |
 | 2 | Researcher | one topic, web, approved verses | `posts/<slug>/research.json` | mid |
 | 3 | Writer | research | `posts/<slug>/draft.md` | strong |
 | 4 | Reviewer | draft, research | `posts/<slug>/review.json`, fixes in `draft.md` | strong, always a fresh agent |
@@ -16,6 +17,10 @@ Every agent gets `engine/rules.md` and its own role file, and nothing else it do
 ## Schedule
 
 Two posts a day, one per run (owner, 2026-12-28). **Switched off until the owner says to start.** `engine/config.json` holds the switch: while `enabled` is `false`, a scheduled run stops at once.
+
+## Listening, once a day
+
+The listener runs once each morning, before the first post, when `listening_enabled` is `true`. The brief goes to the owner and feeds the topic finder. It has no link to publishing: a post that comes from a brief passes the same review and approvals as any other. A post about current events also needs its facts checked again on the day it goes out; the publisher holds it back if they have changed.
 
 ## One run
 

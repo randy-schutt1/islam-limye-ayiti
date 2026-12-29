@@ -1,5 +1,6 @@
 {
   "enabled": false,
+  "listening_enabled": false,
   "posts_per_day": 2,
   "topics_ahead": 14,
   "max_awaiting_approval": 6

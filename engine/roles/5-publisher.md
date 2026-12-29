@@ -13,6 +13,7 @@ You move files. You never change the words of a post.
 }
 ```
 Leave `scholar` out when he isn't needed.
+If the post mentions current events, open its news sources again first. If the facts have changed, hold it and tell the owner.
 5. `node engine/engine.mjs publish <slug>`, run `pnpm build`, then merge to main. Stop if anything other than this post's files would go out with it. After the site deploys, open the live page and check the title, the verses and the links.
 
 If the post's words change after approval, the approval is void: the script checks this.
