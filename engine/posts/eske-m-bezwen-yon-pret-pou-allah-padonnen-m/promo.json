@@ -1,0 +1,24 @@
+{
+  "whatsapp": "Gen yon bagay ki peze sou kè w? Nan Islam, ou ka mande Allah padon dirèkteman, an kreyòl, ak pwòp mo pa w.\nMen kijan pou w fè sa: https://islam-limye-ayiti.vercel.app/atik/eske-m-bezwen-yon-pret-pou-allah-padonnen-m",
+  "facebook": "Kijan pou w mande Allah padon? Nan Islam, ou pale dirèkteman ak Allah: ou regrèt sa ou te fè, ou kite peche a, ou pran desizyon pou w pa tounen ladan l, epi ou repare tò ou fè lòt moun. Ou pa bezwen ni randevou, ni lajan. Si w tonbe ankò, pa dekouraje: retounen vin jwenn Li.",
+  "video_hook": "Si gen yon bagay ou te fè ki anpeche w dòmi, men kijan Islam di w ka mande Allah padon dirèkteman.",
+  "link_from": [
+    {
+      "page": "/atik/tawhid",
+      "where": "Apre fraz sa a: « Pa gen entèmedyè ki nesesè. Ou pale ak Allah dirèkteman. » — ajoute yon lyen: « Li tou: Èske m bezwen yon pè oswa yon pastè pou Allah padonnen m? »"
+    },
+    {
+      "page": "/atik/kiyes-allah-ye",
+      "where": "Apre fraz sa a: « Pa atravè yon entèmedyè, pa atravè yon sen, pa atravè yon prèt — dirèkteman. » — ajoute yon lyen: « Li tou: Èske m bezwen yon pè oswa yon pastè pou Allah padonnen m? »"
+    },
+    {
+      "page": "/atik/danje-vodou",
+      "where": "Apre fraz sa a: « Si w te nan vodou, pa pèdi espwa. Allah padonen tout peche pou moun ki retounen ak senserite. » — ajoute yon lyen: « Li tou: Èske m bezwen yon pè oswa yon pastè pou Allah padonnen m? »"
+    }
+  ],
+  "seo_suggestions": [
+    "Title: keep it. It is phrased as the question a reader would type, with both 'pè' and 'pastè'.",
+    "Excerpt: add the other common wording, 'kijan pou mande Allah padon'. Suggested: 'Kijan pou mande Allah padon? Nan Islam, ou pale dirèkteman ak Allah, san entèmedyè. Aprann etap repantans yo, e poukisa pou w pa dekouraje.'",
+    "Heading: consider changing 'Kisa pou m fè kounye a?' to 'Kijan pou m mande Allah padon?' to match that search."
+  ]
+}

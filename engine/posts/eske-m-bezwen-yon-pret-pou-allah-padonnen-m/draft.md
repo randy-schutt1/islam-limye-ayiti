@@ -1,11 +1,11 @@
 ---
-title: Èske m bezwen yon pè oswa yon pastè pou Bondye padonnen m?
+title: Èske m bezwen yon pè oswa yon pastè pou Allah padonnen m?
 excerpt: Nan Islam, ou mande Allah padon dirèkteman, san entèmedyè. Aprann kisa repantans vle di, ki etap ki ladan l, e poukisa pou w pa janm dekouraje.
 category: tawhid
 ---
-Li lannwit, tout moun nan kay la ap dòmi, men ou menm ou pa ka fèmen je w. Yon bagay ou te fè ap peze sou konsyans ou. Ou ta renmen mande Bondye padon, men ou pa konnen si w gen dwa pale avè L poukont ou, oswa si fòk yon lòt moun fè sa pou ou.
+Li lannwit, tout moun nan kay la ap dòmi, men ou menm ou pa ka fèmen je w. Yon bagay ou te fè ap peze sou konsyans ou. Ou ta renmen mande Allah padon, men ou pa konnen si w gen dwa pale avè L poukont ou, oswa si fòk yon lòt moun fè sa pou ou.
 
-Islam bay yon repons klè: non, ou pa bezwen pèsonn ant ou menm ak Bondye pou L padonnen ou. Ou vire dirèkteman bò kote Allah, sa vle di Bondye, sèl Kreyatè a. Li tou pre, Li tande w, e se Li menm sèl ki padonnen peche. Sa Li mande w se yon repantans ki sensè.
+Islam bay yon repons klè: non, ou pa bezwen pèsonn ant ou menm ak Allah pou L padonnen ou. Allah se non sèl Kreyatè a, Sila anpil Ayisyen rele Bondye. Ou vire dirèkteman bò kote Li. Li tou pre, Li tande w, e se Li menm sèl ki padonnen peche. Sa Li mande w se yon repantans ki sensè.
 
 ## Allah pre moun k'ap rele L la
 
@@ -27,13 +27,13 @@ Yon moun ou te blese ka padonnen w pou tò ou te fè l. Men peche a menm, se dev
 
 Gade kesyon ki nan mitan vèsè a. Repons lan se: pèsonn. Moun sa yo pa rete kole nan peche a lè yo konnen sa yo fè a pa bon.
 
-Lide sa a mache ansanm ak [Tawhid](/atik/tawhid), ki vle di kwè nan yon sèl Bondye e adore Li menm sèl. Priyè nou, espwa nou ak demann padon nou, se ba Li yo ale.
+Lide sa a mache ansanm ak [Tawhid](/atik/tawhid), ki vle di kwè Allah se Youn sèl e adore Li menm sèl. Priyè nou, espwa nou ak demann padon nou, se ba Li yo ale.
 
 Sa pa vle di ou dwe pote tout bagay poukont ou. Ou ka mande yon moun ki gen konesans konsèy, oswa pale ak yon zanmi ou fè konfyans. Yo ka ede w, men se pa yo ki bay padon an.
 
 ## E si peche m yo twò lou?
 
-Gen moun ki santi yo twò sal pou yo pale ak Bondye. Yo panse fòk yo vin pwòp anvan yo priye. Men se pou moun ki tonbe pòt sa a louvri. Allah pale ak yo konsa:
+Gen moun ki santi yo twò sal pou yo pale ak Allah. Yo panse fòk yo vin pwòp anvan yo priye. Men se pou moun ki tonbe pòt sa a louvri. Allah pale ak yo konsa:
 
 [QURAN 39:53]
 

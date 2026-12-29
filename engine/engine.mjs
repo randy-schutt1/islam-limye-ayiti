@@ -186,6 +186,9 @@ function check(slug) {
   const own = readable.replace(/Abou Dawoud/g, "");
   if (/(?<![\p{L}'’])[nwklym] ap(?!\p{L})/iu.test(own)) errors.push("write n'ap, w'ap, k'ap, l'ap, y'ap, m'ap with an apostrophe");
   if (hasTerm(own, "lapriyè")) errors.push('write "priyè", not "lapriyè", outside Quran quotes');
+  if (hasTerm(`${meta.title}\n${meta.excerpt}`, "Bondye")) errors.push('write "Allah", not "Bondye", in the title and excerpt');
+  for (const sentence of body.split(/(?<=[.?!])\s+/).filter((x) => hasTerm(x, "Bondye")))
+    warnings.push(`"Bondye" is only for explaining Allah or for what others say: ${sentence}`);
   for (const { form, use } of forms ?? [])
     if (hasTerm(own, form)) errors.push(`"${form}" is on the avoid list, write "${use}"`);
 
