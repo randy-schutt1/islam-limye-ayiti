@@ -39,6 +39,10 @@ No agent types a verse. The writer puts `[QURAN 16:36]` alone on a line, and `en
 
 Surahs 112-114 are allowed on the owner's word (2026-12-28) though the sheikh has not approved them on the platform. A post that uses them goes to the sheikh.
 
+## Vocabulary
+
+All our Creole content shares one list, `vocabulary.md` in the project files. `engine.mjs check` reads its tables and stops a post that uses a form from the "Avoid" column. New terms go to the list's owner, not into the post on an agent's own choice.
+
 ## Relation to the Haitian Dawah Curriculum
 
 The spoken lessons (`haitian-dawah-curriculum`, 13 agents in Agent Hub) stay separate. This engine borrows that team's rules: placeholders for scripture, fair treatment of Christian belief, a human scholar as a gate for sensitive points. Its published lessons and research are good topic sources. The role files are plain text, so Agent Hub can run them too.

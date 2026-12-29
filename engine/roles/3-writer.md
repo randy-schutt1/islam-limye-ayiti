@@ -7,6 +7,7 @@ Write the post in Haitian Creole from `research.json` only. If a point isn't the
 - **Body:** 3 to 5 `##` headings, each a question or a plain statement. 1 to 3 Quran placeholders, each introduced and then explained in a sentence.
 - **Links:** at least 2 to pages in `internal_links`, inside sentences.
 - **End:** a soft invitation to read on or to ask at `/poze-kesyon`. No call to convert.
+- **Terms:** read the shared vocabulary list before you write, and use its spelling for every term on it.
 - **Avoid:** repeated sentence patterns, "imajine sèn sa a" openings (the older articles all use one), exclamation marks, big claims.
 
 **Write `engine/posts/<slug>/draft.md`:**

@@ -58,6 +58,33 @@ function lookup(ref) {
   return { ref, arabic: arabic.join(" ۝ "), creole: creole.join(" "), approved };
 }
 
+/** Forms the shared vocabulary list says to avoid: Markdown tables with "Use" and "Avoid" columns. */
+function avoidedForms() {
+  const file = path.join(QURAN_DIR, "vocabulary.md");
+  if (!fs.existsSync(file)) return null;
+  const forms = [];
+  let columns = null;
+  for (const line of fs.readFileSync(file, "utf8").split(/\r?\n/)) {
+    if (!line.trim().startsWith("|")) {
+      columns = null;
+      continue;
+    }
+    const cells = line.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.replace(/[*`]/g, "").trim());
+    if (!columns) {
+      columns = { use: cells.findIndex((c) => /^use$/i.test(c)), avoid: cells.findIndex((c) => /^avoid$/i.test(c)) };
+      continue;
+    }
+    if (columns.use < 0 || columns.avoid < 0 || /^:?-+:?$/.test(cells[0])) continue;
+    for (const form of (cells[columns.avoid] ?? "").split(";").map((f) => f.trim()))
+      if (/\p{L}/u.test(form)) forms.push({ form, use: cells[columns.use] });
+  }
+  return forms;
+}
+
+const plain = (s) => s.normalize("NFC").replace(/[\u2018\u2019\u02BC]/g, "'").toLowerCase();
+const hasTerm = (text, form) =>
+  new RegExp(`(?<![\\p{L}\\p{N}'])${plain(form).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\p{L}\\p{N}])`, "u").test(plain(text));
+
 function readDraft(slug) {
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug ?? "")) fail("Give a slug: lowercase letters, digits and dashes.");
   const dir = path.join(ROOT, "engine/posts", slug);
@@ -151,8 +178,12 @@ function check(slug) {
     if (!ok) errors.push(`link to a page that isn't live: ${link}`);
   }
 
-  if (/\bKoran\b/.test(body)) errors.push("write Kor'an, as the sheikh does");
-  if (/etabli lapriyè/i.test(body)) errors.push('write "fè priyè a", as the sheikh does');
+  const readable = [meta.title, meta.excerpt, body.replace(/\]\([^)]*\)/g, "]").replace(/\[QURAN [^\]]+\]/g, "")].join("\n");
+  const forms = avoidedForms();
+  if (!forms) errors.push("vocabulary.md, the shared word list, is missing");
+  else if (!forms.length) errors.push('vocabulary.md has no table with "Use" and "Avoid" columns');
+  for (const { form, use } of forms ?? [])
+    if (hasTerm(readable, form)) errors.push(`"${form}" is on the avoid list, write "${use}"`);
 
   for (const w of warnings) console.log(`warning: ${w}`);
   for (const e of errors) console.log(`error: ${e}`);
