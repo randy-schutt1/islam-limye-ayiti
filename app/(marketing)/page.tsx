@@ -6,7 +6,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
   description:
-    "Yon espas kalm pou aprann sou Izlam, an kreyòl ayisyen. Pawòl klè, repons onèt, san jijman.",
+    "Yon espas kalm pou aprann sou Islam, an kreyòl ayisyen. Pawòl klè, repons onèt, san jijman.",
   path: "/",
 });
 

@@ -1,6 +1,6 @@
 export const SITE_NAME = "Islam Limyè Ayiti";
 export const SITE_TAGLINE =
-  "Yon espas kalm pou aprann sou Izlam, an kreyòl, san presyon.";
+  "Yon espas kalm pou aprann sou Islam, an kreyòl, san presyon.";
 
 export const NAV_PUBLIC = [
   { href: "/", label: "Akèy" },

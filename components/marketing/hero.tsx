@@ -26,7 +26,7 @@ export function Hero() {
         </h1>
 
         <p className="mt-6 max-w-[520px] text-lg font-semibold leading-8 text-royal-900 md:text-xl">
-          Izlam se mesaj Bondye a pou tout limanite. Dekouvri verite yo klèman,
+          Islam se mesaj Bondye a pou tout limanite. Dekouvri verite yo klèman,
           ak kè ouvè.
         </p>
 
@@ -35,7 +35,7 @@ export function Hero() {
             href="/atik/kisa-izlam-ye"
             className="inline-flex items-center gap-3 rounded-md bg-royal px-6 py-3.5 text-base font-extrabold text-white shadow-[0_14px_28px_-16px_rgba(11,46,138,0.85)] transition hover:bg-royal-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal focus-visible:ring-offset-2"
           >
-            Kisa Izlam ye?
+            Kisa Islam ye?
             <ArrowRight className="h-4 w-4" />
           </Link>
           <Link

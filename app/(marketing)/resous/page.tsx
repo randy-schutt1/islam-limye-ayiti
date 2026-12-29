@@ -72,7 +72,7 @@ export default async function ResousPage() {
               <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
                 Antre imèl ou pou nou ka voye nouvo atik, klas, evènman,
                 resous pou pataje, ak opòtinite pou konekte ak lòt Ayisyen k
-                ap aprann sou Izlam.
+                ap aprann sou Islam.
               </p>
               <div className="mt-6">
                 <NewsletterForm />
@@ -88,7 +88,7 @@ export default async function ResousPage() {
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted">
                 Antre adrès ou sou Google Maps pou jwenn moske ki pi pre w.
-                Lè sa posib, rele moske a pou konfime lè lapriyè, klas, ak
+                Lè sa posib, rele moske a pou konfime lè priyè, klas, ak
                 sèvis pou nouvo vizitè.
               </p>
               <div className="mt-5 flex flex-wrap gap-3">
@@ -123,7 +123,7 @@ export default async function ResousPage() {
                 Videyo pou aprann pi fasil
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted">
-                Kòmanse ak videyo kout sou fondasyon Izlam, Shahada, lapriyè,
+                Kòmanse ak videyo kout sou fondasyon Islam, Shahada, priyè,
                 ak kesyon moun poze souvan. Ekip la ka ajoute lis videyo
                 kreyòl espesyal lè yo verifye sous yo.
               </p>
@@ -134,7 +134,7 @@ export default async function ResousPage() {
                   rel="noreferrer"
                   className="inline-flex items-center justify-between gap-3 rounded-md border border-royal/10 px-4 py-3 text-sm font-extrabold text-royal-900 transition hover:border-royal/30 hover:text-royal"
                 >
-                  Kisa Izlam ye? <ExternalLink className="h-4 w-4" />
+                  Kisa Islam ye? <ExternalLink className="h-4 w-4" />
                 </a>
                 <a
                   href="https://www.youtube.com/results?search_query=how+to+pray+salah+for+beginners"
@@ -142,7 +142,7 @@ export default async function ResousPage() {
                   rel="noreferrer"
                   className="inline-flex items-center justify-between gap-3 rounded-md border border-royal/10 px-4 py-3 text-sm font-extrabold text-royal-900 transition hover:border-royal/30 hover:text-royal"
                 >
-                  Kijan pou aprann salat <ExternalLink className="h-4 w-4" />
+                  Kijan pou aprann fè priyè <ExternalLink className="h-4 w-4" />
                 </a>
                 <a
                   href="https://www.youtube.com/results?search_query=islam+in+haitian+creole"

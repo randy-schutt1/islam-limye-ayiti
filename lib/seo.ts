@@ -23,7 +23,7 @@ export function buildMetadata(opts: {
   const title = opts.title ?? { absolute: SITE_NAME };
   const description =
     opts.description ??
-    "Yon espas kalm pou aprann sou Izlam, an kreyòl, san presyon.";
+    "Yon espas kalm pou aprann sou Islam, an kreyòl, san presyon.";
   const url = `${SITE_URL}${opts.path ?? ""}`;
   const image = opts.image ?? "/opengraph-image";
 

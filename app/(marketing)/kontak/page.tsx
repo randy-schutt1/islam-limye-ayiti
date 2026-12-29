@@ -12,7 +12,7 @@ export const metadata = buildMetadata({
 const channels = [
   {
     icon: MessageCircleQuestion,
-    title: "Yon kesyon sou Izlam?",
+    title: "Yon kesyon sou Islam?",
     body: "Itilize fòm anonim — se chemen ki pi rapid pou jwenn yon repons.",
     cta: { href: "/poze-kesyon", label: "Poze yon kesyon" },
   },

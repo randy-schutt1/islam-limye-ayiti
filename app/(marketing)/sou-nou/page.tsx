@@ -23,7 +23,7 @@ export default function SouNouPage() {
       <div className="space-y-6 text-base leading-relaxed text-ink/90">
         <p>
           Islam Limyè Ayiti se yon espas piti, fèt ak swen, pou
-          Ayisyen ki vle aprann sou Izlam nan lang yo, ak san presyon. Nou pa
+          Ayisyen ki vle aprann sou Islam nan lang yo, ak san presyon. Nou pa
           yon mosk, ni yon enstitisyon — sèl yon pwojè edikatif onèt.
         </p>
         <p>

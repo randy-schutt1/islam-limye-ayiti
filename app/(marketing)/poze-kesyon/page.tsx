@@ -5,7 +5,7 @@ import { QuestionForm } from "@/components/forms/question-form";
 export const metadata = buildMetadata({
   title: "Poze yon kesyon",
   description:
-    "Poze nenpòt kesyon sou Izlam — anonim, san jijman, ak repons onèt.",
+    "Poze nenpòt kesyon sou Islam — anonim, san jijman, ak repons onèt.",
   path: "/poze-kesyon",
 });
 

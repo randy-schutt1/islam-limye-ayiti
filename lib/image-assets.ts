@@ -5,7 +5,7 @@ export const heroImage = {
 
 export const scriptureBandImage = {
   src: "/images/bands/quran-lantern-band.png",
-  alt: "Koran ouvè sou yon sipò ak yon lanp limen",
+  alt: "Kor'an ouvè sou yon sipò ak yon lanp limen",
 };
 
 type ImageAsset = { src: string; alt: string };
@@ -33,7 +33,7 @@ export const categoryImages: Record<string, ImageAsset> = {
   },
   "koran-an": {
     src: "/images/categories/koran-an.png",
-    alt: "Koran sou yon sipò an bwa",
+    alt: "Kor'an sou yon sipò an bwa",
   },
   "apre-lanmo": {
     src: "/images/categories/apre-lanmo.png",
