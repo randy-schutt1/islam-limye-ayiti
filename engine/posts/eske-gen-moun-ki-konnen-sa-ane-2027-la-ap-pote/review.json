@@ -1,0 +1,32 @@
+{
+  "verdict": "pass",
+  "fixed": [
+    "\"Li toujou bay moun pwofesi\" -> \"Li kontinye bay moun pwofesi jodi a\": 'toujou' could be read as 'always' instead of 'still'.",
+    "\"Li pa t chita ap tann.\" -> \"Li te pran pasyans, men li te aji tou.\": the Quran praises Jacob's patience (12:18, 12:83), so the old sentence was unfair to it.",
+    "Rumour step: now says to try to confirm a piece of news before sharing it, and to leave predictions alone. The old wording could have discouraged people from passing on a real safety warning.",
+    "\"Li tande w depi jodi a\" -> \"Li tande w kounye a menm\": the old wording could suggest that Allah starts hearing today.",
+    "\"pa p janm\" -> \"p ap janm\": the shared spelling.",
+    "Second review: reordered the Jak 4:13-15 sentence so it reads naturally (\"Li mande tou pou moun di ... lè y'ap pale sou demen\")."
+  ],
+  "changes": [],
+  "has_ruling": true,
+  "new_terms": [
+    "devinè = diviner, soothsayer",
+    "envizib la = the unseen (al-ghayb); used in the approved verses 7:188, 6:50 and 27:65 but not on the shared list",
+    "leson kat = card reading",
+    "oungan, manbo = Vodou priest, priestess (the site article danje-vodou writes 'hougan')",
+    "pwofesi = prophecy",
+    "revelasyon = revelation"
+  ],
+  "doubt": "The new wording on decree and on present-day prophecy matches 9:51, 39:7 and 33:40 as I read them, but both are points of belief the sheikh should confirm.",
+  "for_scholar": [
+    "RULING: \"Men Islam entèdi moun al mande yon devinè sa ki kache.\" The Zad fiqh books do not cover it; source is Ibn Baz on Kitab al-Tawhid, chapter on soothsayers (opened: asking is forbidden even without believing). No difference with the Hanbali position was recorded.",
+    "The post does not mention that believing a diviner's claim to know the unseen is graver than asking (Ibn Baz and IslamQA 112069 call it disbelief), nor the hadith in Muslim 2230. Left out so as not to frighten readers. Is that acceptable?",
+    "THE UNSEEN (7:188): \"Pwofèt la ﷺ te konnen ladan l sèlman sa Allah te fè l konnen.\"",
+    "FORECASTS: \"Lè yon moun gade syèl la epi l di lapli ka tonbe, l'ap gade siy, l'ap fè yon estimasyon, e li ka twonpe l.\"",
+    "DECREE, after 9:51: \"Li di anyen pa rive nou andeyò dekrè Allah, sa Li deside ak konesans Li. Nou pa toujou konprann poukisa. Men nou pa pou kont nou: Allah se Pwotektè nou.\" / \"Sa pa vle di Allah kontan ak mal moun fè. Sa pa vle di moun ki soufri yo koupab non plis.\" The line on Allah not being pleased with wrongdoing rests on 39:7, which speaks of disbelief; is the wider wording right?",
+    "PROPHECY: \"Mizilman kwè Mouhammad ﷺ se dènye pwofèt la (33:40). Se poutèt sa, nou pa pran pwofesi okenn moun jodi a kòm yon revelasyon ki soti nan Allah.\" True dreams are not mentioned. Is that acceptable?",
+    "The post greets nobody for the New Year and gives no ruling on 1 January. Is that right?"
+  ],
+  "confidence_creole": "medium"
+}
