@@ -36,7 +36,9 @@ export function PamphletDownloads({ pamphlets }: { pamphlets: Pamphlet[] }) {
                 alt=""
                 width={p.cover.width}
                 height={p.cover.height}
-                sizes="112px"
+                // Already small. The image optimizer would keep serving an old
+                // cover after the file is replaced.
+                unoptimized
                 className="h-auto w-20 shrink-0 self-start rounded-md sm:w-28"
               />
               <div className="flex min-w-0 flex-1 flex-col">

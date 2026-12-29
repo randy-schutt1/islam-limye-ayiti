@@ -1,22 +1,26 @@
 #!/usr/bin/env python3
 """Add (or replace) a pamphlet on /resous.
 
-Takes the finished 2-sided, 3-panel US-letter PDF and writes:
-  <slug>-telefon.pdf   one panel per page, in reading order
+Takes the finished 2-sided, 3-panel US-letter PDF and the original cover image,
+and writes:
+  <slug>-telefon.pdf   the cover, then one panel per page in reading order
   <slug>-enprime.pdf   the folded sheet, for printing
-  <slug>.webp          cover thumbnail
+  <slug>.webp          cover picture for the site
   <slug>.json          what makes it appear on the site
+
+The cover image is never changed: no cropping, retouching, text, boxes or
+stamps. It is only saved at a smaller size.
 
 Signed off by the sheikh (--approved-on): files go to public/bwochi/ and
 lib/content/pamphlets/, and the live site shows them on its next deploy.
 
 Not signed off yet (--draft): everything goes to drafts/bwochi/, with a draft
-stamp on every page. The live site never includes that folder; previews and
+stamp on every text panel. The live site never includes that folder; previews and
 `pnpm dev` do. This repo is public, though, so a pushed draft can still be read
 on GitHub. Approving a pamphlet later removes its draft.
 
   pip install pymupdf pillow
-  python3 scripts/add-pamphlet.py ki-moun-ki-allah final.pdf \
+  python3 scripts/add-pamphlet.py ki-moun-ki-allah final.pdf --cover cover.png \
     --title "Ki moun ki Allah?" --description "..." --order 1 --draft
 """
 import argparse
@@ -35,8 +39,8 @@ ROOT = Path(__file__).resolve().parent.parent
 # The cover is a little wider than the panels that fold in behind it.
 OUTSIDE = (0, 265.5, 526.5, 792)
 INSIDE = (0, 264, 528, 792)
-# (page, panel) in the order a person reads the folded pamphlet.
-READING_ORDER = [(0, 2), (1, 0), (1, 1), (1, 2), (0, 0), (0, 1)]
+# (page, panel) of the text panels, in the order a person reads them.
+READING_ORDER = [(1, 0), (1, 1), (1, 2), (0, 0), (0, 1)]
 
 
 def shrink_photos(doc, dpi):
@@ -73,8 +77,13 @@ def finish(doc, path, dpi):
     return path.stat().st_size
 
 
-def phone_version(source, title):
+def phone_version(source, title, cover):
     out = pymupdf.open()
+    # The whole cover image, on a page of its own shape.
+    data = io.BytesIO()
+    cover.resize((900, round(900 * cover.height / cover.width)), Image.LANCZOS).save(data, "JPEG", quality=82)
+    front = out.new_page(width=264, height=264 * cover.height / cover.width)
+    front.insert_image(front.rect, stream=data.getvalue(), keep_proportion=False)
     for page_no, panel in READING_ORDER:
         edges = INSIDE if page_no else OUTSIDE
         clip = pymupdf.Rect(edges[panel], 0, edges[panel + 1], 612)
@@ -93,14 +102,17 @@ def phone_version(source, title):
 
 
 def stamp(doc):
-    """Mark every page as a draft, in the top margin."""
+    """Mark every text panel as a draft, in the top margin. Never the cover."""
     text = "BOUYON - POKO APWOUVE"
-    for page in doc:
-        width = pymupdf.get_text_length(text, "hebo", 8) + 12
-        # One stamp per panel: three on the folded sheet, one on a phone page.
-        panels = 3 if page.rect.width > 400 else 1
-        for i in range(panels):
-            x = page.rect.width / panels * (i + 0.5) - width / 2
+    width = pymupdf.get_text_length(text, "hebo", 8) + 12
+    for number, page in enumerate(doc):
+        if page.rect.width > 400:  # folded sheet: the cover is the last panel outside
+            edges = INSIDE if number else OUTSIDE
+            middles = [(edges[i] + edges[i + 1]) / 2 for i in range(3 if number else 2)]
+        else:  # phone version: the cover is the first page
+            middles = [page.rect.width / 2] if number else []
+        for middle in middles:
+            x = middle - width / 2
             page.draw_rect(pymupdf.Rect(x, 4, x + width, 17), color=None, fill=(0.64, 0.09, 0.12))
             page.insert_text((x + 6, 13.3), text, fontname="hebo", fontsize=8, color=(1, 1, 1))
 
@@ -109,6 +121,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("slug")
     ap.add_argument("pdf", type=Path)
+    ap.add_argument("--cover", type=Path, required=True, help="the original cover image, used whole")
     ap.add_argument("--title", required=True)
     ap.add_argument("--description", required=True)
     ap.add_argument("--order", type=int, required=True, help="position in the list, 1 = first")
@@ -133,9 +146,10 @@ def main():
         sys.exit("this pamphlet is already approved and on the site")
     public.mkdir(parents=True, exist_ok=True)
     entries.mkdir(parents=True, exist_ok=True)
-    phone = phone_version(source, a.title)
-    cover = phone[0].get_pixmap(dpi=110)
-    Image.open(io.BytesIO(cover.tobytes("png"))).save(public / f"{a.slug}.webp", quality=75)
+    cover = Image.open(a.cover).convert("RGB")
+    phone = phone_version(source, a.title, cover)
+    thumb = cover.resize((336, round(336 * cover.height / cover.width)), Image.LANCZOS)
+    thumb.save(public / f"{a.slug}.webp", quality=80)
     pages = len(phone)
     if a.draft:
         stamp(phone)
@@ -152,7 +166,7 @@ def main():
         "pages": pages,
         "phone_bytes": phone_bytes,
         "print_bytes": print_bytes,
-        "cover": {"width": cover.width, "height": cover.height},
+        "cover": {"width": thumb.width, "height": thumb.height},
     }
     (entries / f"{a.slug}.json").write_text(json.dumps(entry, ensure_ascii=False, indent=2) + "\n", "utf8")
     if not a.draft:
