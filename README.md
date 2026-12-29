@@ -78,6 +78,22 @@ wiring the database.
    ```
 4. Save as draft, then Publish.
 
+## Adding a pamphlet
+
+Pamphlets appear at the top of `/resous` once added. This repo is public and
+there is no draft state, so add one only after the sheikh has signed it off.
+
+```bash
+pip install pymupdf pillow
+python3 scripts/add-pamphlet.py ki-moun-ki-allah final.pdf \
+  --title "Ki moun ki Allah?" --description "..." --order 1 \
+  --approved-on YYYY-MM-DD
+```
+
+From the two-sided folded sheet it makes a phone PDF (one panel per page, in
+reading order), a smaller print PDF, the cover image and the entry in
+`lib/content/pamphlets/`. Commit all four files.
+
 ## Project structure (abbreviated)
 
 ```

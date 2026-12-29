@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { getCategories, getFaqItems } from "@/lib/content";
+import { getPamphlets } from "@/lib/content/pamphlets-store";
 import { FaqList } from "@/components/marketing/faq-list";
+import { PamphletDownloads } from "@/components/marketing/pamphlet-downloads";
 import { Button } from "@/components/ui/button";
 import { buildMetadata } from "@/lib/seo";
 import { NewsletterForm } from "@/components/forms/newsletter-form";
@@ -22,9 +24,10 @@ export const metadata = buildMetadata({
 });
 
 export default async function ResousPage() {
-  const [faqs, categories] = await Promise.all([
+  const [faqs, categories, pamphlets] = await Promise.all([
     getFaqItems(),
     getCategories(),
+    getPamphlets(),
   ]);
 
   return (
@@ -43,6 +46,8 @@ export default async function ResousPage() {
           </p>
         </div>
       </section>
+
+      {pamphlets.length > 0 && <PamphletDownloads pamphlets={pamphlets} />}
 
       <section className="mx-auto max-w-6xl px-6 py-16 md:py-20">
         <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
@@ -175,24 +180,26 @@ export default async function ResousPage() {
               </Button>
             </article>
 
-            <article className="rounded-2xl border border-royal/10 bg-white p-7">
-              <span className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-gold/15 text-gold-600">
-                <Download className="h-5 w-5" />
-              </span>
-              <h3 className="font-display text-xl text-ink">
-                Telechaje pou pataje
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted">
-                Bwochi kout an PDF, ak ti gid pou debitan. Ou ka pataje yo ak
-                fanmi ou san koneksyon entènèt.
-              </p>
-              <Button asChild variant="secondary" className="mt-5">
-                <Link href="/poze-kesyon">
-                  <Sparkles className="h-4 w-4" />
-                  Mande pake PDF la
-                </Link>
-              </Button>
-            </article>
+            {pamphlets.length === 0 && (
+              <article className="rounded-2xl border border-royal/10 bg-white p-7">
+                <span className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-gold/15 text-gold-600">
+                  <Download className="h-5 w-5" />
+                </span>
+                <h3 className="font-display text-xl text-ink">
+                  Telechaje pou pataje
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted">
+                  Bwochi kout an PDF, ak ti gid pou debitan. Ou ka pataje yo ak
+                  fanmi ou san koneksyon entènèt.
+                </p>
+                <Button asChild variant="secondary" className="mt-5">
+                  <Link href="/poze-kesyon">
+                    <Sparkles className="h-4 w-4" />
+                    Mande pake PDF la
+                  </Link>
+                </Button>
+              </article>
+            )}
           </div>
         </div>
       </section>
