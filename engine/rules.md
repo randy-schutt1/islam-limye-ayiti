@@ -12,7 +12,14 @@
 
 **Scope.** Belief in one God, the prophets, the Quran, prayer and worship as an introduction, character, life after death, common questions. Follow the understanding of Ahl as-Sunnah wal-Jama'ah. Leave out politics and quarrels between Muslims. A question about someone's own case gets "ask a person of knowledge".
 
-**Rulings follow the Hanbali school** (owner, 2026-12-28). State the relied-upon Hanbali position, from a named Hanbali work such as Zad al-Mustaqni', Al-Rawd al-Murbi', 'Umdat al-Fiqh or Al-Mughni, or a page that cites one. Don't mix in another school's ruling. Zad Academy (zad-academy.com) is a good reference for belief, fiqh, hadith and the Prophet's life (owner, 2026-12-28). It is a reference for facts, not text to copy. Where it gives a ruling that differs from the Hanbali position, or doesn't say which school it follows, write the Hanbali one and record the difference in `doubt` for the sheikh. Where schools differ in something readers will see others do, one calm sentence is enough: "lòt lekòl fè l yon lòt jan". A post with any ruling goes to the sheikh.
+**Rulings come from Zad Academy's fiqh books first** (owner, 2026-12-28, "a primary source over the Hanbali view").
+1. Say what the Zad books say, with level and page.
+2. Where Zad differs from the Hanbali position, follow Zad, and note the difference for the sheikh. The post itself doesn't argue the point.
+3. Only where the Zad books don't cover the question, use the relied-upon Hanbali position, from a named Hanbali work or a page that cites one.
+4. Don't mix in another school's ruling. Where readers will see others do it differently, one calm sentence is enough: "lòt lekòl fè l yon lòt jan".
+5. A post with any ruling goes to the sheikh.
+
+Zad Academy is also a good reference for belief, hadith and the Prophet's life. The books are all rights reserved: take facts from them, never their sentences.
 
 **Creole.** Natural Haitian Creole in the official spelling, not French in disguise. Short sentences. Common words. Use the sheikh's terms: Allah, Kor'an an, Mouhammad, Jezi, Mari, Moyiz, Abraham, Noe, Senyè, lafwa, lakrentif pou Allah, asosye lòt bagay ak Allah (shirk), zakat, lavi aprè a, Jou Rezirèksyon an, Paradi. Explain an Arabic term the first time. Write ﷺ after the Prophet's name.
 

@@ -25,7 +25,7 @@ export type Article = {
   /** Set on posts written by the blog engine (see engine/README.md). */
   kind?: "blog";
   updated_at?: string;
-  sources?: { title: string; url: string }[];
+  sources?: { title: string; url?: string }[];
 };
 
 export type LearningPath = {

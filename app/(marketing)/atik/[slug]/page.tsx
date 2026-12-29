@@ -209,15 +209,19 @@ export default async function ArticlePage({
                 </h2>
                 <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-ink/80">
                   {article.sources.map((source) => (
-                    <li key={source.url}>
-                      <a
-                        href={source.url}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="text-royal hover:underline"
-                      >
-                        {source.title}
-                      </a>
+                    <li key={source.url ?? source.title}>
+                      {source.url ? (
+                        <a
+                          href={source.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="text-royal hover:underline"
+                        >
+                          {source.title}
+                        </a>
+                      ) : (
+                        source.title
+                      )}
                     </li>
                   ))}
                 </ul>

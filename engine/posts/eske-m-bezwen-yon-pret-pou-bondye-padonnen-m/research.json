@@ -114,27 +114,37 @@
     {
       "ruling_en": "Repentance is regret for past sins and resolve to leave them for good, for Allah's sake.",
       "hanbali_work": "Ibn Muflih, al-Adab al-Shar'iyya (selections; page gives no volume/page)",
-      "url": "https://kalemtayeb.com/safahat/item/102916"
+      "url": "https://kalemtayeb.com/safahat/item/102916",
+      "zad": "not covered",
+      "difference": null
     },
     {
       "ruling_en": "Repentance requires giving back what was wrongly taken, or its replacement; whoever cannot intends to return it as soon as able.",
       "hanbali_work": "Ibn Muflih, al-Adab al-Shar'iyya (selections; page gives no volume/page)",
-      "url": "https://kalemtayeb.com/safahat/item/102916"
+      "url": "https://kalemtayeb.com/safahat/item/102916",
+      "zad": "not covered",
+      "difference": null
     },
     {
       "ruling_en": "Someone spoken badly of behind their back who does not know of it need not be told; seek forgiveness and pray for them, since telling can hurt them again and start a quarrel.",
       "hanbali_work": "Ibn Muflih, al-Adab al-Shar'iyya 1/92, as cited on the page; al-Qadi chose that telling is not required",
-      "url": "https://islamqa.info/ar/answers/6308"
+      "url": "https://islamqa.info/ar/answers/6308",
+      "zad": "not covered",
+      "difference": null
     },
     {
       "ruling_en": "Falling into the sin again does not cancel the earlier repentance.",
       "hanbali_work": "Ibn Muflih, al-Adab al-Shar'iyya: the author calls this the more apparent view in the school and in evidence; he also reports Hanbali statements to the contrary",
-      "url": "https://kalemtayeb.com/safahat/item/102916"
+      "url": "https://kalemtayeb.com/safahat/item/102916",
+      "zad": "not covered",
+      "difference": null
     },
     {
       "ruling_en": "Personal supplication outside the formal prayer may be made in any language.",
       "hanbali_work": "Ibn Taymiyyah, al-Fatawa al-Kubra 2/424, as cited on the page",
-      "url": "https://islamqa.info/ar/answers/262254"
+      "url": "https://islamqa.info/ar/answers/262254",
+      "zad": "not covered",
+      "difference": null
     }
   ],
   "sources": [
@@ -204,6 +214,7 @@
     "Repentance before death is a condition, but it is not in rulings because no Hanbali work was opened for it. It rests on Q 4:18 and S2 (Islamweb, which names no school). The sheikh should confirm.",
     "Backbiting: Ibn Muflih reports more than one opinion; seen only through S7, not in the book itself. al-Nawawi reports that most Shafi'is require telling the person what was said. The sheikh should confirm.",
     "Relapse: S6 also cites Hanbali texts saying that relapse breaks repentance (Nihayat al-Mubtadi'in; Ibn 'Aqil on resolving to return). The draft follows the view Ibn Muflih prefers. The sheikh should confirm.",
-    "Supplication language: S8 does not say whether the Ibn Taymiyyah passage is limited to outside prayer. Inside prayer S8 gives the Hanbali position as allowed only for one unable to use Arabic; the draft only says the daily prayer has its own words."
+    "Supplication language: S8 does not say whether the Ibn Taymiyyah passage is limited to outside prayer. Inside prayer S8 gives the Hanbali position as allowed only for one unable to use Arabic; the draft only says the daily prayer has its own words.",
+    "Zad's fiqh books list no section on repentance, returning property, backbiting or personal supplication (checked in the topic index, not by reading every page), so these rulings rest on Hanbali works."
   ]
 }

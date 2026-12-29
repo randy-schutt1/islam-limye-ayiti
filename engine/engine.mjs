@@ -16,6 +16,8 @@ const fail = (msg) => {
 };
 const readJson = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
 
+const ZAD_PAGE = /^Level [1-4], pp?\. \d+/;
+
 let verses;
 function loadVerses() {
   if (verses) return verses;
@@ -126,8 +128,14 @@ function check(slug) {
   else {
     for (const s of [...(research.sources ?? []), ...(research.hadith ?? [])])
       if (!/^https:\/\//.test(s.url ?? "")) errors.push(`source without an https link: ${s.title ?? s.ref}`);
-    for (const r of research.rulings ?? [])
-      if (!r.hanbali_work?.trim() || !/^https:\/\//.test(r.url ?? "")) errors.push(`ruling without a Hanbali source: ${r.ruling_en}`);
+    for (const r of research.rulings ?? []) {
+      // Zad Academy's books come first; a Hanbali work only where Zad is silent.
+      const inZad = ZAD_PAGE.test(r.zad ?? "");
+      if (!inZad && r.zad !== "not covered")
+        errors.push(`ruling must give "zad" as "Level N, p. N" or "not covered": ${r.ruling_en}`);
+      if (!inZad && (!r.hanbali_work?.trim() || !/^https:\/\//.test(r.url ?? "")))
+        errors.push(`not in Zad, so it needs a Hanbali work and link: ${r.ruling_en}`);
+    }
     for (const h of research.hadith ?? [])
       if (!/sahih|hasan/i.test(h.grade ?? "")) errors.push(`hadith not graded sahih or hasan: ${h.ref}`);
   }
@@ -177,6 +185,9 @@ function toArticle(slug, status) {
     ...(existing?.status === "published" ? { updated_at: now } : {}),
     author: "Limyè Ayiti",
     sources: [
+      ...(research?.rulings ?? [])
+        .filter((r) => ZAD_PAGE.test(r.zad ?? ""))
+        .map((r) => ({ title: `Zad Academy, Fiqh, ${r.zad}` })),
       ...(research?.hadith ?? []).map((h) => ({ title: h.ref, url: h.url })),
       ...(research?.sources ?? []).map((s) => ({ title: s.title, url: s.url })),
     ],

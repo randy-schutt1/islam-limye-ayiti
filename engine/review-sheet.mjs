@@ -44,7 +44,7 @@ h1{font-size:22pt;line-height:1.2;color:#0b2e8a;margin:.2em 0}h2{font-size:14pt;
 <p class="note">Draft for approval. Not on the site.</p>
 <h1>${esc(article.title_ht)}</h1><p class="note">${esc(article.excerpt_ht)}</p>
 ${body}
-${article.sources?.length ? `<h2>Sous</h2><ul class="note">${article.sources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join("")}</ul>` : ""}
+${article.sources?.length ? `<h2>Sous</h2><ul class="note">${article.sources.map((s) => `<li>${s.url ? `<a href="${esc(s.url)}">${esc(s.title)}</a>` : esc(s.title)}</li>`).join("")}</ul>` : ""}
 ${points ? `<section class="points"><h2>For the sheikh</h2><p>Please confirm or correct each point.</p><ol>${points}</ol></section>` : ""}
 </html>`);
 console.log(out);
