@@ -137,7 +137,7 @@
     "keywords": [
       "vin Mizilman ak fanmi",
       "fanmi kretyen",
-      "respè pou paran nan Izlam"
+      "respè pou paran nan Islam"
     ],
     "evidence": "judgement",
     "needs_ruling": false,
@@ -183,9 +183,9 @@
     "reader": "A Christian who thinks Islam is a late invention with nothing to do with Abraham, Moses or Jesus.",
     "angle_en": "He called to the same worship of one God as the earlier prophets (42:13, 46:9).",
     "keywords": [
-      "kiyès ki fonde Izlam",
+      "kiyès ki fonde Islam",
       "Mouhammad ak Jezi",
-      "ki laj Izlam"
+      "ki laj Islam"
     ],
     "evidence": "judgement",
     "needs_ruling": false,
@@ -193,7 +193,7 @@
     "status": "ready"
   },
   {
-    "slug": "eske-jezi-te-fe-mirak-dapre-izlam",
+    "slug": "eske-jezi-te-fe-mirak-dapre-islam",
     "question_ht": "Èske Mizilman kwè Jezi te fè mirak?",
     "category_slug": "jezi-nan-izlam",
     "reader": "A Christian surprised that Muslims speak of Jesus at all.",
@@ -216,7 +216,7 @@
     "angle_en": "The Quran describes believing families reunited (13:23, 52:21), without judging any named person's fate.",
     "keywords": [
       "fanmi apre lanmò",
-      "Paradi nan Izlam",
+      "Paradi nan Islam",
       "èske n ap rekonèt moun nou yo"
     ],
     "evidence": "judgement",
@@ -225,13 +225,13 @@
     "status": "ready"
   },
   {
-    "slug": "ki-plas-manman-genyen-nan-izlam",
-    "question_ht": "Ki plas yon manman genyen nan Izlam?",
+    "slug": "ki-plas-manman-genyen-nan-islam",
+    "question_ht": "Ki plas yon manman genyen nan Islam?",
     "category_slug": "dwa-fanm",
     "reader": "A woman or mother who has heard that Islam thinks little of women.",
     "angle_en": "Mothers are owed great kindness and care, from the Quran (46:15) and one sound hadith the researcher must open and check.",
     "keywords": [
-      "manman nan Izlam",
+      "manman nan Islam",
       "dwa manman",
       "respè pou fanm"
     ],
@@ -247,7 +247,7 @@
     "reader": "Someone who thinks modesty rules fall only on women.",
     "angle_en": "Men are addressed first, about their gaze and conduct, before women (24:30-31); Hanbali minimum for men's covering.",
     "keywords": [
-      "pidè gason nan Izlam",
+      "pidè gason nan Islam",
       "hijab gason",
       "rad Mizilman"
     ],
