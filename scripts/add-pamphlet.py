@@ -54,7 +54,7 @@ def shrink_photos(doc, dpi):
                 widest[info["xref"]] = max(shown, widest.get(info["xref"], 0))
     for xref, inches in widest.items():
         kind = doc.xref_get_key(xref, "Filter")[1]
-        lossless = kind == "/FlateDecode"  # how the cover is stored
+        lossless = kind == "/FlateDecode"
         if kind != "/DCTDecode" and not lossless:
             continue
         if lossless:
@@ -68,11 +68,13 @@ def shrink_photos(doc, dpi):
             image = Image.open(io.BytesIO(doc.xref_stream_raw(xref)))
         if image.mode not in ("RGB", "L"):
             continue
-        # The cover keeps all its pixels; only the background wash gets smaller.
-        scale = 1 if lossless else min(1, inches * dpi / image.width)
+        # The cover keeps all its pixels; only the background wash, which spans
+        # the whole sheet, gets smaller.
+        is_cover = lossless or inches < 5
+        scale = 1 if is_cover else min(1, inches * dpi / image.width)
         image = image.resize((round(image.width * scale), round(image.height * scale)), Image.LANCZOS)
         data = io.BytesIO()
-        image.save(data, "JPEG", quality=92 if lossless else 72, optimize=True)
+        image.save(data, "JPEG", quality=88 if is_cover else 72, optimize=True)
         if data.tell() >= len(doc.xref_stream_raw(xref)):
             continue
         doc.update_stream(xref, data.getvalue(), compress=False)
