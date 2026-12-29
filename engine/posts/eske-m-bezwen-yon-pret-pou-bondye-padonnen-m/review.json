@@ -1,0 +1,24 @@
+{
+  "verdict": "pass",
+  "fixed": [
+    "Checked: all four changes asked for in the first review were made and match the reopened sources (Ibn Muflih selections, IslamQA 6308 and 262254)",
+    "Removed \"Vèsè a montre tou ke\" (French construction, not needed)",
+    "\"Yo panse fòk yo vin pwòp anvan, epi apre sa y a priye\" → \"Yo panse fòk yo vin pwòp anvan yo priye\" (shorter)",
+    "\"mete kont ant nou\" → \"mete kont ant nou de a\" (clearer)",
+    "\"ki jan\" → \"kijan\" (same spelling as the rest of the post)",
+    "Cut \"Sa ka rive.\" and shortened \"Moun sa yo ka ede w jwenn chemen an\" to \"Yo ka ede w\" (length)"
+  ],
+  "changes": [],
+  "has_ruling": true,
+  "doubt": "Readers who are not Muslim may think repentance is complete without believing in Allah alone and leaving shirk. The post links repentance to faith only briefly (25:70). Should it say more, gently?",
+  "for_scholar": [
+    "Conditions of repentance: \"Mande Allah padon.\" / \"Regrèt sa ou te fè a.\" / \"Kite peche a.\" / \"Pran desizyon pou w pa tounen ladan l.\" / \"Repare tò ou fè lòt moun.\"",
+    "Before death: \"Pòt repantans lan louvri pandan w vivan, anvan lanmò rive.\" No Hanbali work was opened for this; it rests on 4:18 and Islamweb.",
+    "Returning property (Ibn Muflih, al-Adab al-Shar'iyya): \"renmèt li sa ki pou li, oswa sa l vo. Si w pa gen mwayen kounye a, fè entansyon renmèt li depi w kapab.\"",
+    "Backbiting (Ibn Muflih reports this as the Hanbali choice, and other opinions too): \"Si w te pale yon moun mal dèyè do l epi li pa konnen sa, ou pa bezwen al di l sa.\"",
+    "Personal supplication in Creole (Ibn Taymiyyah, al-Fatawa al-Kubra 2/424): \"ou ka pale ak Allah an kreyòl, ak pwòp mo pa w.\"",
+    "Relapse (the view Ibn Muflih prefers; some Hanbali texts differ): \"Sa pa vle di premye repantans ou a te fo, ni pòt la pa fèmen pou sa.\"",
+    "Doubt, is faith in Allah alone clear enough here: \"lè repantans lan mache ak lafwa ak yon lavi ki chanje\""
+  ],
+  "confidence_creole": "medium"
+}

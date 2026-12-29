@@ -63,7 +63,7 @@ export default async function ArticlePage({
   const coverImage = article.cover_image_url
     ? { src: article.cover_image_url, alt: article.title_ht }
     : getArticleCoverImage(article.slug, article.category_slug);
-  const date = formatDateHt(article.published_at);
+  const date = formatDateHt(article.updated_at ?? article.published_at);
   const articleUrl = `${SITE.url}/atik/${article.slug}`;
   const shareText = `${article.title_ht} — ${articleUrl}`;
 
@@ -73,6 +73,9 @@ export default async function ArticlePage({
     headline: article.title_ht,
     description: article.excerpt_ht,
     datePublished: article.published_at,
+    dateModified: article.updated_at ?? article.published_at,
+    mainEntityOfPage: articleUrl,
+    image: new URL(coverImage.src, SITE.url).toString(),
     inLanguage: "ht",
     author: { "@type": "Organization", name: "Islam Limyè Ayiti" },
   };
@@ -170,7 +173,9 @@ export default async function ArticlePage({
           <article className="min-w-0">
             <header className="mb-8">
               <h1 className="font-display text-4xl font-extrabold leading-[1.08] tracking-normal text-royal-900 md:text-5xl">
-                {category?.title_ht ?? article.title_ht}
+                {article.kind === "blog"
+                  ? article.title_ht
+                  : (category?.title_ht ?? article.title_ht)}
               </h1>
               <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-semibold text-royal-900/65">
                 <span>Mizajou: {date}</span>
@@ -193,6 +198,31 @@ export default async function ArticlePage({
             </div>
 
             <ArticleBody html={html} />
+
+            {article.sources && article.sources.length > 0 && (
+              <section aria-labelledby="sous" className="mt-10">
+                <h2
+                  id="sous"
+                  className="font-display text-lg font-extrabold text-royal-900"
+                >
+                  Sous
+                </h2>
+                <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-ink/80">
+                  {article.sources.map((source) => (
+                    <li key={source.url}>
+                      <a
+                        href={source.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-royal hover:underline"
+                      >
+                        {source.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
 
             <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-royal/10 pt-6">
               <BookmarkButton

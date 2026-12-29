@@ -1,0 +1,44 @@
+# Blog engine
+
+Six agents take a blog post from idea to published page. Each has one role file in `engine/roles/`, does one job, and hands a file to the next. Nothing goes live until a person has approved it.
+
+| # | Agent | Reads | Writes | Model tier |
+|---|---|---|---|---|
+| 1 | Topic finder | idea bank, past posts, web | `engine/topics.json` | small |
+| 2 | Researcher | one topic, web, approved verses | `posts/<slug>/research.json` | mid |
+| 3 | Writer | research | `posts/<slug>/draft.md` | strong |
+| 4 | Reviewer | draft, research | `posts/<slug>/review.json`, fixes in `draft.md` | strong, always a fresh agent |
+| 5 | Publisher | reviewed draft, approvals | `lib/content/articles/<slug>.json` | small |
+| 6 | Promoter | the post | `posts/<slug>/promo.json` | mid |
+
+Every agent gets `engine/rules.md` and its own role file, and nothing else it doesn't need.
+
+## Schedule
+
+Two posts a day, one per run (owner, 2026-12-28). **Switched off until the owner says to start.** `engine/config.json` holds the switch: while `enabled` is `false`, a scheduled run stops at once.
+
+## One run
+
+1. **Publish.** If a post is `approved` in `topics.json`, take the oldest and run the publisher on it. One per run, so approved posts go out evenly.
+2. **Refill.** If fewer than 14 topics are `ready` (a week's worth), run the topic finder.
+3. **Write one.** Skip this if 6 posts are already `awaiting-approval`. Take the first `ready` topic and run agents 2, 3, 4 in order. The reviewer sends it back to the writer at most twice; after that, set the topic to `needs-owner` and leave it.
+4. `node engine/engine.mjs build <slug>` puts in the sheikh's Quran wording and saves the post as a **draft** the site does not show. It prints who has to approve.
+5. Run the promoter. Its texts are drafts too.
+6. Commit, set the topic to `awaiting-approval`, and send the owner one message a day with every waiting post. Mark the ones the sheikh must see.
+
+## Who approves (owner, 2026-12-28)
+
+- **Every post:** the owner.
+- **Also the sheikh** when the post has a ruling, a hadith, or Quran wording he hasn't approved yet, or when the reviewer is unsure about a point of belief.
+
+The script works out hadith and Quran wording by itself; the reviewer marks rulings and doubts. `publish` refuses until the needed approvals are in `approval.json`.
+
+## Quran wording
+
+No agent types a verse. The writer puts `[QURAN 16:36]` alone on a line, and `engine.mjs` replaces it with the Arabic and the Creole that the sheikh approved. It refuses any verse without an approved text. The verse files are not in this public repository; the script looks in `/mnt/project-files/`, or in the folder named by `QURAN_DIR`.
+
+Surahs 112-114 are allowed on the owner's word (2026-12-28) though the sheikh has not approved them on the platform. A post that uses them goes to the sheikh.
+
+## Relation to the Haitian Dawah Curriculum
+
+The spoken lessons (`haitian-dawah-curriculum`, 13 agents in Agent Hub) stay separate. This engine borrows that team's rules: placeholders for scripture, fair treatment of Christian belief, a human scholar as a gate for sensitive points. Its published lessons and research are good topic sources. The role files are plain text, so Agent Hub can run them too.

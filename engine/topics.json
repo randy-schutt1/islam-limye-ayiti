@@ -1,0 +1,227 @@
+[
+  {
+    "slug": "eske-mizilman-jene-tankou-kretyen-nan-karem",
+    "question_ht": "Èske Mizilman jene tankou kretyen nan Karèm?",
+    "category_slug": "kisa-izlam-ye",
+    "reader": "A curious Christian who sees Lent and Ramadan arrive the same week and wonders if it is the same fast.",
+    "angle_en": "What the Ramadan fast is for and what it shares with and differs from Lent, described with no ruling; the Quran says fasting was also prescribed to those before (2:183).",
+    "keywords": [
+      "jèn Mizilman",
+      "kisa Ramadan ye",
+      "Karèm ak Ramadan",
+      "jeûne musulman et carême"
+    ],
+    "evidence": "judgement",
+    "needs_ruling": false,
+    "timing": "2027-02-01",
+    "status": "ready"
+  },
+  {
+    "slug": "poukisa-tranbleman-te-rive",
+    "question_ht": "Si Bondye bon, poukisa li kite tranbleman tè rive?",
+    "category_slug": "poukisa-nou-egziste",
+    "reader": "Someone still grieving around 12 January who has heard that the earthquake was a punishment.",
+    "angle_en": "Hardship is a test, patience is rewarded and nobody can say a victim was being punished (2:155-157); comfort, not debate.",
+    "keywords": [
+      "poukisa Bondye kite moun soufri",
+      "tranbleman tè 12 janvye",
+      "soufrans ak lafwa"
+    ],
+    "evidence": "idea-bank",
+    "needs_ruling": false,
+    "timing": "2027-01-08",
+    "status": "ready"
+  },
+  {
+    "slug": "eske-nou-fet-ak-peche-adan",
+    "question_ht": "Èske nou fèt ak peche Adan an?",
+    "category_slug": "kiyes-allah-ye",
+    "reader": "A Christian raised on original sin who wonders what Islam says about Adam and Eve.",
+    "angle_en": "Adam and his wife repented and were forgiven; no one carries another's burden (2:35-37, 6:164).",
+    "keywords": [
+      "peche orijinèl",
+      "Adan ak Èv nan Koran",
+      "èske Mizilman kwè nan Adan"
+    ],
+    "evidence": "judgement",
+    "needs_ruling": false,
+    "timing": null,
+    "status": "ready"
+  },
+  {
+    "slug": "kijan-pou-m-prepare-premye-ramadan-mwen",
+    "question_ht": "Se premye Ramadan mwen: kijan pou m prepare?",
+    "category_slug": "kisa-izlam-ye",
+    "reader": "A new Muslim, maybe the only one at home, worried about fasting while working in the heat.",
+    "angle_en": "The basics of the fast in the Hanbali position, simple practical preparation, and who to ask about health or personal cases.",
+    "keywords": [
+      "premye Ramadan",
+      "kijan pou jene Ramadan",
+      "Ramadan 2027 Ayiti"
+    ],
+    "evidence": "judgement",
+    "needs_ruling": true,
+    "timing": "2027-01-25",
+    "status": "ready"
+  },
+  {
+    "slug": "poukisa-ramadan-se-mwa-koran-an",
+    "question_ht": "Poukisa Ramadan se mwa Koran an?",
+    "category_slug": "koran-an",
+    "reader": "A neighbour or new Muslim who hears the Quran recited more in Ramadan and wants to know why.",
+    "angle_en": "The Quran began to be sent down in Ramadan as guidance (2:185); how to start reading its meaning.",
+    "keywords": [
+      "Ramadan ak Koran",
+      "kisa Koran an ye",
+      "mwa Ramadan"
+    ],
+    "evidence": "judgement",
+    "needs_ruling": false,
+    "timing": "2027-02-06",
+    "status": "ready"
+  },
+  {
+    "slug": "eske-mizilman-ka-manje-vyann-kochon",
+    "question_ht": "Poukisa Mizilman pa manje kochon?",
+    "category_slug": "kisa-izlam-ye",
+    "reader": "A Haitian who eats griyo and asks a Muslim friend why they refuse it.",
+    "angle_en": "It is obedience to Allah, stated in the Quran (2:173) and also found in the Old Testament (Levitik 11:7); no mocking of those who eat it.",
+    "keywords": [
+      "Mizilman kochon",
+      "poukisa Mizilman pa manje griyo",
+      "manje alal"
+    ],
+    "evidence": "judgement",
+    "needs_ruling": true,
+    "timing": null,
+    "status": "ready"
+  },
+  {
+    "slug": "eske-m-ka-vin-mizilman-epi-renmen-fanmi-kretyen-m",
+    "question_ht": "Si m vin Mizilman, èske m ap oblije kite fanmi m?",
+    "category_slug": "ere-sou-izlam",
+    "reader": "Someone drawn to Islam who fears losing parents, and parents who fear losing a child.",
+    "angle_en": "Islam keeps kindness to parents even when beliefs differ (31:14-15).",
+    "keywords": [
+      "vin Mizilman ak fanmi",
+      "fanmi kretyen",
+      "respè pou paran nan Izlam"
+    ],
+    "evidence": "judgement",
+    "needs_ruling": false,
+    "timing": null,
+    "status": "ready"
+  },
+  {
+    "slug": "eske-m-bezwen-yon-pret-pou-bondye-padonnen-m",
+    "question_ht": "Èske m bezwen yon pè oswa yon pastè pou Bondye padonnen m?",
+    "category_slug": "tawhid",
+    "reader": "Someone carrying guilt who has always gone through a go-between.",
+    "angle_en": "Turn to Allah directly, in any language of your heart; do not despair of His mercy (2:186, 39:53).",
+    "keywords": [
+      "padon Bondye",
+      "kijan pou repanti",
+      "lapriyè dirèk ak Bondye"
+    ],
+    "evidence": "idea-bank",
+    "needs_ruling": false,
+    "timing": null,
+    "status": "awaiting-approval"
+  },
+  {
+    "slug": "mwen-pe-move-zespri-ak-maji-ki-pwoteksyon",
+    "question_ht": "Mwen pè move zespri ak maji: kisa ki ka pwoteje m?",
+    "category_slug": "danje-vodou",
+    "reader": "Someone who grew up beside Vodou and pays for protection out of fear.",
+    "angle_en": "Protection is sought from Allah alone, with no object or payment (2:255); respectful toward those who serve the lwa.",
+    "keywords": [
+      "pwoteksyon kont move zespri",
+      "pè maji",
+      "Ayat al-Kursi an kreyòl"
+    ],
+    "evidence": "idea-bank",
+    "needs_ruling": false,
+    "timing": null,
+    "status": "ready"
+  },
+  {
+    "slug": "eske-mouhammad-te-pote-yon-nouvo-relijyon",
+    "question_ht": "Èske Mouhammad ﷺ te kreye yon nouvo relijyon?",
+    "category_slug": "pwofet-muhammad",
+    "reader": "A Christian who thinks Islam is a late invention with nothing to do with Abraham, Moses or Jesus.",
+    "angle_en": "He called to the same worship of one God as the earlier prophets (42:13, 46:9).",
+    "keywords": [
+      "kiyès ki fonde Izlam",
+      "Mouhammad ak Jezi",
+      "ki laj Izlam"
+    ],
+    "evidence": "judgement",
+    "needs_ruling": false,
+    "timing": null,
+    "status": "ready"
+  },
+  {
+    "slug": "eske-jezi-te-fe-mirak-dapre-izlam",
+    "question_ht": "Èske Mizilman kwè Jezi te fè mirak?",
+    "category_slug": "jezi-nan-izlam",
+    "reader": "A Christian surprised that Muslims speak of Jesus at all.",
+    "angle_en": "Yes: the Quran tells of his miracles, done by Allah's permission (3:49, 19:29-33).",
+    "keywords": [
+      "mirak Jezi nan Koran",
+      "Mizilman ak Jezi",
+      "Jezi pale nan bèso"
+    ],
+    "evidence": "judgement",
+    "needs_ruling": false,
+    "timing": null,
+    "status": "ready"
+  },
+  {
+    "slug": "eske-n-ap-jwenn-fanmi-nou-nan-paradi",
+    "question_ht": "Èske n ap jwenn fanmi nou ankò nan Paradi?",
+    "category_slug": "apre-lanmo",
+    "reader": "A bereaved person who wants to know whether death separates families for good.",
+    "angle_en": "The Quran describes believing families reunited (13:23, 52:21), without judging any named person's fate.",
+    "keywords": [
+      "fanmi apre lanmò",
+      "Paradi nan Izlam",
+      "èske n ap rekonèt moun nou yo"
+    ],
+    "evidence": "judgement",
+    "needs_ruling": false,
+    "timing": null,
+    "status": "ready"
+  },
+  {
+    "slug": "ki-plas-manman-genyen-nan-izlam",
+    "question_ht": "Ki plas yon manman genyen nan Izlam?",
+    "category_slug": "dwa-fanm",
+    "reader": "A woman or mother who has heard that Islam thinks little of women.",
+    "angle_en": "Mothers are owed great kindness and care, from the Quran (46:15) and one sound hadith the researcher must open and check.",
+    "keywords": [
+      "manman nan Izlam",
+      "dwa manman",
+      "respè pou fanm"
+    ],
+    "evidence": "judgement",
+    "needs_ruling": true,
+    "timing": null,
+    "status": "ready"
+  },
+  {
+    "slug": "eske-gason-mizilman-gen-reg-pide-tou",
+    "question_ht": "Èske se fanm sèlman ki gen règ pidè, oswa gason tou?",
+    "category_slug": "hijab",
+    "reader": "Someone who thinks modesty rules fall only on women.",
+    "angle_en": "Men are addressed first, about their gaze and conduct, before women (24:30-31); Hanbali minimum for men's covering.",
+    "keywords": [
+      "pidè gason nan Izlam",
+      "hijab gason",
+      "rad Mizilman"
+    ],
+    "evidence": "idea-bank",
+    "needs_ruling": true,
+    "timing": null,
+    "status": "ready"
+  }
+]

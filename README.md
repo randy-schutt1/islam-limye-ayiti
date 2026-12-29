@@ -78,6 +78,12 @@ wiring the database.
    ```
 4. Save as draft, then Publish.
 
+## Blog agents
+
+Blog posts are prepared by six agents and go live only after a person approves
+them. See [`engine/README.md`](engine/README.md). The schedule is off until
+`engine/config.json` says `"enabled": true`.
+
 ## Project structure (abbreviated)
 
 ```

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Plus_Jakarta_Sans } from "next/font/google";
+import { Amiri_Quran, Inter, Plus_Jakarta_Sans } from "next/font/google";
 import { SITE_URL } from "@/lib/seo";
 import "./globals.css";
 
@@ -13,6 +13,15 @@ const jakarta = Plus_Jakarta_Sans({
   variable: "--font-display",
   subsets: ["latin"],
   display: "swap",
+});
+
+// Only downloaded on pages that show Arabic.
+const amiriQuran = Amiri_Quran({
+  variable: "--font-arabic",
+  weight: "400",
+  subsets: ["arabic"],
+  display: "swap",
+  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -33,7 +42,7 @@ export default function RootLayout({
   return (
     <html
       lang="ht"
-      className={`${inter.variable} ${jakarta.variable} h-full antialiased`}
+      className={`${inter.variable} ${jakarta.variable} ${amiriQuran.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col overflow-x-hidden bg-white text-ink">
         <a

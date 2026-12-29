@@ -29,7 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const articleRoutes: MetadataRoute.Sitemap = articles.map((a) => ({
     url: `${base}/atik/${a.slug}`,
-    lastModified: new Date(a.published_at),
+    lastModified: new Date(a.updated_at ?? a.published_at),
     changeFrequency: "monthly",
     priority: 0.6,
   }));

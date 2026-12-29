@@ -72,6 +72,8 @@ async function writeFileMode(
   }
   const nowIso = new Date().toISOString();
   const next: Article = {
+    // Keep fields this form doesn't edit (kind, sources).
+    ...existing,
     id: existing?.id ?? `art-${data.slug}`,
     slug: data.slug,
     category_slug: data.category_slug ?? existing?.category_slug ?? data.slug,

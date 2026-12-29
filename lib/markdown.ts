@@ -17,6 +17,10 @@ type MarkdownNode = {
   depth?: number;
   children?: MarkdownNode[];
   value?: string;
+  position?: {
+    start: { line: number; column: number; offset?: number };
+    end: { line: number; column: number; offset?: number };
+  };
 };
 
 /**
@@ -42,6 +46,28 @@ function remarkCustomDirectives() {
   };
 }
 
+/**
+ * remark-directive also reads inline text such as "(25:70)" or "10:30" as a
+ * directive named "70" and drops it. We only use block directives, so turn
+ * every inline one back into the text the author wrote.
+ */
+function remarkKeepInlineColons() {
+  return (tree: MarkdownNode, file: { value: unknown }) => {
+    const source = String(file.value);
+    visit(tree, (node: MarkdownNode) => {
+      if (node.type !== "textDirective") return;
+      const start = node.position?.start.offset;
+      const end = node.position?.end.offset;
+      node.type = "text";
+      node.value =
+        start === undefined || end === undefined
+          ? `:${node.name ?? ""}`
+          : source.slice(start, end);
+      node.children = undefined;
+    });
+  };
+}
+
 export type Heading = { depth: number; text: string; slug: string };
 
 export async function renderMarkdown(md: string): Promise<{
@@ -55,6 +81,7 @@ export async function renderMarkdown(md: string): Promise<{
     .use(remarkParse)
     .use(remarkGfm)
     .use(remarkDirective)
+    .use(remarkKeepInlineColons)
     .use(remarkCustomDirectives)
     .use(() => (tree: MarkdownNode) => {
       visit(tree, "heading", (node: MarkdownNode) => {

@@ -5,6 +5,7 @@ export const SITE_TAGLINE =
 export const NAV_PUBLIC = [
   { href: "/", label: "Akèy" },
   { href: "/aprann", label: "Aprann" },
+  { href: "/atik", label: "Blog" },
   { href: "/resous", label: "Resous" },
   { href: "/sou-nou", label: "Sou Nou" },
   { href: "/kontakte-nou", label: "Kontakte Nou" },

@@ -95,10 +95,17 @@ h1, h2, h3, h4, h5, h6 {
   border-radius: 4px;
 }
 
+/* Each paragraph takes its direction from its own first letter, so the Creole
+   under an Arabic verse stays left-to-right. */
+.ayah-quote p {
+  unicode-bidi: plaintext;
+}
+
 .ayah-quote p:first-child {
-  direction: rtl;
-  font-size: 1.55rem;
-  line-height: 2.35rem;
+  font-family: var(--font-arabic), var(--font-display), serif;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 3.2rem;
 }
 
 .ayah-quote p + p {
