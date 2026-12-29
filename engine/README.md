@@ -24,7 +24,7 @@ Two posts a day, one per run (owner, 2026-12-28). **Switched off until the owner
 3. **Write one.** Skip this if 6 posts are already `awaiting-approval`. Take the first `ready` topic and run agents 2, 3, 4 in order. The reviewer sends it back to the writer at most twice; after that, set the topic to `needs-owner` and leave it.
 4. `node engine/engine.mjs build <slug>` puts in the sheikh's Quran wording and saves the post as a **draft** the site does not show. It prints who has to approve.
 5. Run the promoter. Its texts are drafts too.
-6. Commit, set the topic to `awaiting-approval`, and send the owner one message a day with every waiting post. Mark the ones the sheikh must see.
+6. Commit, set the topic to `awaiting-approval`, and send the owner one message a day with every waiting post, each as a PDF made from `node engine/review-sheet.mjs <slug> <file.html>`. Mark the ones the sheikh must see.
 
 ## Who approves (owner, 2026-12-28)
 
