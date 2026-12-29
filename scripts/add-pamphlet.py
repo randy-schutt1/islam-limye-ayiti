@@ -2,17 +2,22 @@
 """Add (or replace) a pamphlet on /resous.
 
 Takes the finished 2-sided, 3-panel US-letter PDF and writes:
-  public/bwochi/<slug>-telefon.pdf   one panel per page, in reading order
-  public/bwochi/<slug>-enprime.pdf   the folded sheet, for printing
-  public/bwochi/<slug>.webp          cover thumbnail
-  lib/content/pamphlets/<slug>.json  what makes it appear on the site
+  <slug>-telefon.pdf   one panel per page, in reading order
+  <slug>-enprime.pdf   the folded sheet, for printing
+  <slug>.webp          cover thumbnail
+  <slug>.json          what makes it appear on the site
 
-This repo is public and the site has no draft state: anything added here can be
-downloaded. Run it only once the sheikh has signed off the pamphlet.
+Signed off by the sheikh (--approved-on): files go to public/bwochi/ and
+lib/content/pamphlets/, and the live site shows them on its next deploy.
+
+Not signed off yet (--draft): everything goes to drafts/bwochi/, with a draft
+stamp on every page. The live site never includes that folder; previews and
+`pnpm dev` do. This repo is public, though, so a pushed draft can still be read
+on GitHub. Approving a pamphlet later removes its draft.
 
   pip install pymupdf pillow
   python3 scripts/add-pamphlet.py ki-moun-ki-allah final.pdf \
-    --title "Ki moun ki Allah?" --description "..." --order 1 --approved-on 2027-01-15
+    --title "Ki moun ki Allah?" --description "..." --order 1 --draft
 """
 import argparse
 import datetime
@@ -34,9 +39,36 @@ INSIDE = (0, 264, 528, 792)
 READING_ORDER = [(0, 2), (1, 0), (1, 1), (1, 2), (0, 0), (0, 1)]
 
 
+def shrink_photos(doc, dpi):
+    """Resample the photos. doc.rewrite_images() would be shorter, but it drops
+    the ﷺ from bold text in some PDF readers."""
+    widest = {}
+    for page in doc:
+        for info in page.get_image_info(xrefs=True):
+            if info["xref"]:
+                shown = pymupdf.Rect(info["bbox"]).width / 72
+                widest[info["xref"]] = max(shown, widest.get(info["xref"], 0))
+    for xref, inches in widest.items():
+        if doc.xref_get_key(xref, "Filter")[1] != "/DCTDecode":
+            continue
+        image = Image.open(io.BytesIO(doc.xref_stream_raw(xref)))
+        if image.mode not in ("RGB", "L"):
+            continue
+        scale = min(1, inches * dpi / image.width)
+        image = image.resize((round(image.width * scale), round(image.height * scale)), Image.LANCZOS)
+        data = io.BytesIO()
+        image.save(data, "JPEG", quality=72, optimize=True)
+        if data.tell() >= len(doc.xref_stream_raw(xref)):
+            continue
+        doc.update_stream(xref, data.getvalue(), compress=False)
+        for key, value in (("Filter", "/DCTDecode"), ("Width", str(image.width)), ("Height", str(image.height)),
+                           ("ColorSpace", "/DeviceRGB" if image.mode == "RGB" else "/DeviceGray"),
+                           ("ColorTransform", "null"), ("DecodeParms", "null")):
+            doc.xref_set_key(xref, key, value)
+
+
 def finish(doc, path, dpi):
-    doc.rewrite_images(dpi_threshold=dpi + 20, dpi_target=dpi, quality=72)
-    doc.subset_fonts()
+    shrink_photos(doc, dpi)
     doc.save(path, garbage=4, deflate=True, use_objstms=1)
     return path.stat().st_size
 
@@ -60,6 +92,19 @@ def phone_version(source, title):
     return out
 
 
+def stamp(doc):
+    """Mark every page as a draft, in the top margin."""
+    text = "BOUYON - POKO APWOUVE"
+    for page in doc:
+        width = pymupdf.get_text_length(text, "hebo", 8) + 12
+        # One stamp per panel: three on the folded sheet, one on a phone page.
+        panels = 3 if page.rect.width > 400 else 1
+        for i in range(panels):
+            x = page.rect.width / panels * (i + 0.5) - width / 2
+            page.draw_rect(pymupdf.Rect(x, 4, x + width, 17), color=None, fill=(0.64, 0.09, 0.12))
+            page.insert_text((x + 6, 13.3), text, fontname="hebo", fontsize=8, color=(1, 1, 1))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("slug")
@@ -67,8 +112,10 @@ def main():
     ap.add_argument("--title", required=True)
     ap.add_argument("--description", required=True)
     ap.add_argument("--order", type=int, required=True, help="position in the list, 1 = first")
-    ap.add_argument("--approved-on", required=True, type=datetime.date.fromisoformat,
-                    help="date the sheikh signed it off, YYYY-MM-DD")
+    state = ap.add_mutually_exclusive_group(required=True)
+    state.add_argument("--approved-on", type=datetime.date.fromisoformat,
+                       help="date the sheikh signed it off, YYYY-MM-DD")
+    state.add_argument("--draft", action="store_true", help="not signed off yet: keep it off the live site")
     a = ap.parse_args()
 
     if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", a.slug):
@@ -76,15 +123,23 @@ def main():
     source = pymupdf.open(a.pdf)
     if len(source) != 2 or any(tuple(round(n) for n in p.rect) != (0, 0, 792, 612) for p in source):
         sys.exit("expected 2 landscape US-letter pages (792 x 612 pt), trimmed")
-    if re.search(r"\[ .+? \]", "".join(p.get_text() for p in source)):
+    if not a.draft and re.search(r"\[ .+? \]", "".join(p.get_text() for p in source)):
         sys.exit("the pamphlet still has a [ placeholder ] in it, such as the contact details")
 
-    public = ROOT / "public" / "bwochi"
+    drafts = ROOT / "drafts" / "bwochi"
+    public = drafts if a.draft else ROOT / "public" / "bwochi"
+    entries = drafts if a.draft else ROOT / "lib" / "content" / "pamphlets"
+    if a.draft and (ROOT / "lib" / "content" / "pamphlets" / f"{a.slug}.json").exists():
+        sys.exit("this pamphlet is already approved and on the site")
     public.mkdir(parents=True, exist_ok=True)
+    entries.mkdir(parents=True, exist_ok=True)
     phone = phone_version(source, a.title)
     cover = phone[0].get_pixmap(dpi=110)
     Image.open(io.BytesIO(cover.tobytes("png"))).save(public / f"{a.slug}.webp", quality=75)
     pages = len(phone)
+    if a.draft:
+        stamp(phone)
+        stamp(source)
     phone_bytes = finish(phone, public / f"{a.slug}-telefon.pdf", 130)
     print_bytes = finish(source, public / f"{a.slug}-enprime.pdf", 250)
 
@@ -93,15 +148,16 @@ def main():
         "title_ht": a.title,
         "description_ht": a.description,
         "sort_order": a.order,
-        "approved_on": a.approved_on.isoformat(),
+        "approved_on": a.approved_on.isoformat() if a.approved_on else None,
         "pages": pages,
         "phone_bytes": phone_bytes,
         "print_bytes": print_bytes,
         "cover": {"width": cover.width, "height": cover.height},
     }
-    out = ROOT / "lib" / "content" / "pamphlets" / f"{a.slug}.json"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(entry, ensure_ascii=False, indent=2) + "\n", "utf8")
+    (entries / f"{a.slug}.json").write_text(json.dumps(entry, ensure_ascii=False, indent=2) + "\n", "utf8")
+    if not a.draft:
+        for name in (f"{a.slug}-telefon.pdf", f"{a.slug}-enprime.pdf", f"{a.slug}.webp", f"{a.slug}.json"):
+            (drafts / name).unlink(missing_ok=True)
     print(f"{a.slug}: phone {phone_bytes // 1024} KB, print {print_bytes // 1024} KB")
 
 
