@@ -134,7 +134,7 @@ export async function sendQuestionNotification(opts: {
 
   const html = `
     <div style="font-family:system-ui,sans-serif;max-width:560px;line-height:1.5">
-      <h2 style="margin:0 0 12px;font-size:16px">Nouvo kesyon sou Izlam Limyè Ayiti</h2>
+      <h2 style="margin:0 0 12px;font-size:16px">Nouvo kesyon sou Islam Limyè Ayiti</h2>
       <p style="margin:0 0 4px"><strong>Kategori:</strong> ${escapeHtml(opts.category_slug || "(pa espesifye)")}</p>
       <p style="margin:0 0 16px"><strong>Imèl repons:</strong> ${escapeHtml(opts.reply_email || "(anonim)")}</p>
       <div style="background:#f7f3ea;border-radius:12px;padding:14px 16px;white-space:pre-wrap;color:#1a1a1a">${escapeHtml(opts.body)}</div>

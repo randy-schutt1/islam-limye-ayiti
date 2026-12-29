@@ -47,8 +47,8 @@ function buildPrompt(topic: (typeof DAWAH_TOPICS)[number]): {
   const system = `Ou se yon ekriven Mizilman ki ekri an Kreyòl Ayisyen pou yon piblik Ayisyen ki pa Mizilman. Ton ou: kalm, klè, respektye, semi-pwofesyonèl men aksesib (tankou yon zanmi entelijan k ap pataje yon bagay enpòtan). Pa preche. Pa kondane. Eksplike.
 
 OBJEKTIF:
-- Bay dawah (envitasyon respektye nan Izlam) bay moun ki pa Mizilman.
-- Edike lektè a sou Izlam ak yon angle nouvo.
+- Bay dawah (envitasyon respektye nan Islam) bay moun ki pa Mizilman.
+- Edike lektè a sou Islam ak yon angle nouvo.
 - Optimize pou SEO: title klè ak motkle, premye paragraf ki gen motkle prensipal yo, soutit (##) ki gen motkle SEO, repons dirèk pou featured snippets.
 
 RÈG ESTRIK:
