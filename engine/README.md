@@ -41,7 +41,7 @@ Surahs 112-114 are allowed on the owner's word (2026-12-28) though the sheikh ha
 
 ## Vocabulary
 
-All our Creole content shares one list, `vocabulary.md` in the project files. `engine.mjs check` reads its tables and stops a post that uses a form from the "Avoid" column. New terms go to the list's owner, not into the post on an agent's own choice.
+All our Creole content shares one list, `vocabulary.md` in the project files. `engine.mjs check` reads its tables and stops a post that uses a form from the "Avoid" column. It also checks two rules from the notes: "priyè" and not "lapriyè" in our own text, and the apostrophe in "k'ap". New terms go to the list's owner, not into the post on an agent's own choice.
 
 ## Relation to the Haitian Dawah Curriculum
 

@@ -182,8 +182,12 @@ function check(slug) {
   const forms = avoidedForms();
   if (!forms) errors.push("vocabulary.md, the shared word list, is missing");
   else if (!forms.length) errors.push('vocabulary.md has no table with "Use" and "Avoid" columns');
+  // Rules the list gives in its notes: names inside other names, and forms that are wrong only in our own text.
+  const own = readable.replace(/Abou Dawoud/g, "");
+  if (/(?<![\p{L}'’])[nwklym] ap(?!\p{L})/iu.test(own)) errors.push("write n'ap, w'ap, k'ap, l'ap, y'ap, m'ap with an apostrophe");
+  if (hasTerm(own, "lapriyè")) errors.push('write "priyè", not "lapriyè", outside Quran quotes');
   for (const { form, use } of forms ?? [])
-    if (hasTerm(readable, form)) errors.push(`"${form}" is on the avoid list, write "${use}"`);
+    if (hasTerm(own, form)) errors.push(`"${form}" is on the avoid list, write "${use}"`);
 
   for (const w of warnings) console.log(`warning: ${w}`);
   for (const e of errors) console.log(`error: ${e}`);
