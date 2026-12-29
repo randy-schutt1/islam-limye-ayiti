@@ -1,0 +1,197 @@
+{
+  "about": "Yearly topics for the blog. set_by 'owner' is fixed (2026-12-28): never replace the topic, only take a fresh angle each year. 'proposed' waits for the owner's yes. Islamic dates are expected dates and follow the moon sighting. Every post passes the normal review and approvals.",
+  "start_days_before": 21,
+  "to_approvers_days_before": 14,
+  "entries": [
+    {
+      "id": "independence",
+      "when": "01-01",
+      "date_2027": "2027-01-01",
+      "occasion": "Independence Day",
+      "question_ht": "Èske Boukman te Mizilman, e ki plas Islam te genyen nan Revolisyon Ayisyen an?",
+      "angle_en": "Boukman and the Islamic influence on the Haitian Revolution. Say what is documented and what historians debate.",
+      "set_by": "owner"
+    },
+    {
+      "id": "ancestors",
+      "when": "01-02",
+      "date_2027": "2027-01-02",
+      "occasion": "Ancestors' Day",
+      "question_ht": "Kijan yon Mizilman ka onore zansèt li yo?",
+      "angle_en": "Honour, gratitude and prayer for the dead, without worship of ancestors.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "earthquake",
+      "when": "01-12",
+      "date_2027": "2027-01-12",
+      "occasion": "Earthquake remembrance",
+      "question_ht": "Si Allah gen mizèrikòd, poukisa tranbleman tè a te rive?",
+      "angle_en": "Comfort, never blame. A trial is not proof of guilt.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "ramadan",
+      "when": "hijri 09-01",
+      "date_2027": "2027-02-08",
+      "occasion": "Ramadan begins (also Carnival, 7 to 9 February, and Ash Wednesday, 10 February)",
+      "question_ht": "Èske Mizilman jene tankou kretyen nan Karèm?",
+      "angle_en": "What the fast is for, for Christians who meet Lent the same week. Daily Ramadan questions during the month.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "last-ten-nights",
+      "when": "hijri 09-20",
+      "date_2027": "2027-02-27",
+      "occasion": "Last ten nights of Ramadan",
+      "question_ht": "Poukisa Ramadan se mwa Kor'an an?",
+      "angle_en": "The night the Quran was sent down.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "eid-al-fitr",
+      "when": "hijri 10-01",
+      "date_2027": "2027-03-09",
+      "occasion": "Eid al-Fitr",
+      "question_ht": "Kisa Mizilman fete apre Ramadan?",
+      "angle_en": "Thanks to Allah, and food for the poor.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "good-friday-easter",
+      "when": "easter -2 to easter",
+      "date_2027": "2027-03-26 to 2027-03-28",
+      "occasion": "Good Friday and Easter",
+      "question_ht": "Èske yo te krisifye Jezi?",
+      "angle_en": "The crucifixion in Islam and why Jesus was not crucified (4:157-158). State Christian belief fairly.",
+      "set_by": "owner"
+    },
+    {
+      "id": "labour",
+      "when": "05-01",
+      "date_2027": "2027-05-01",
+      "occasion": "Labour and Agriculture Day",
+      "question_ht": "Kisa Islam di sou travay ak latè?",
+      "angle_en": "Honest work and planting as good deeds; fair pay.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "eid-al-adha",
+      "when": "hijri 12-10",
+      "date_2027": "2027-05-16",
+      "occasion": "Day of Arafah (15 May) and Eid al-Adha",
+      "question_ht": "Poukisa Mizilman touye yon bèt pou Eid al-Adha?",
+      "angle_en": "Abraham's obedience, sharing meat, and why the sacrifice is for Allah alone.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "flag-day",
+      "when": "05-18",
+      "date_2027": "2027-05-18",
+      "occasion": "Flag and Universities' Day",
+      "question_ht": "Kisa Islam di sou inyon yon pèp?",
+      "angle_en": "One origin, no race above another (49:13); knowledge and unity.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "mothers",
+      "when": "last Sunday of May",
+      "date_2027": "2027-05-30",
+      "occasion": "Mother's Day in Haiti",
+      "question_ht": "Ki plas yon manman genyen nan Islam?",
+      "angle_en": "The mother's right; Mary and Hagar as examples.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "hijri-year",
+      "when": "hijri 01-01",
+      "date_2027": "2027-06-06",
+      "occasion": "New Islamic year",
+      "question_ht": "Poukisa kalandriye Mizilman an diferan?",
+      "angle_en": "The Prophet's ﷺ move to Medina: leaving home for the sake of faith.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "ashura",
+      "when": "hijri 01-10",
+      "date_2027": "2027-06-15",
+      "occasion": "Ashura",
+      "question_ht": "Kisa ki te rive Moyiz jou Achoura?",
+      "angle_en": "Moses, Pharaoh and a people freed.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "fathers",
+      "when": "last Sunday of June",
+      "date_2027": "2027-06-27",
+      "occasion": "Father's Day in Haiti",
+      "question_ht": "Kisa Islam mande yon papa?",
+      "angle_en": "Luqman's advice to his son.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "slave-trade",
+      "when": "08-23",
+      "date_2027": "2027-08-23",
+      "occasion": "Day for the Remembrance of the Slave Trade",
+      "question_ht": "Kiyès ki te Mizilman yo te mennen nan esklavaj Amerik la?",
+      "angle_en": "Documented lives only.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "back-to-school",
+      "when": "first Monday of September",
+      "date_2027": "2027-09-06",
+      "occasion": "School year",
+      "question_ht": "Poukisa premye mo Kor'an an se \"Li\"?",
+      "angle_en": "Learning as worship, for girls and boys.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "dessalines",
+      "when": "10-17",
+      "date_2027": "2027-10-17",
+      "occasion": "Death of Dessalines",
+      "question_ht": "Kisa Islam mande yon lidè?",
+      "angle_en": "Leadership as a trust. No party, no candidate; an election round is set for 4 October 2027.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "day-of-dead",
+      "when": "11-01 to 11-02",
+      "date_2027": "2027-11-01 to 2027-11-02",
+      "occasion": "All Saints, All Souls and Gede",
+      "question_ht": "Kisa ki rive yon moun apre lanmò?",
+      "angle_en": "What Islam teaches about the grave and what helps the dead. Respect for those who mourn.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "vertieres",
+      "when": "11-18",
+      "date_2027": "2027-11-18",
+      "occasion": "Battle of Vertières",
+      "question_ht": "Kisa libète vle di nan Islam?",
+      "angle_en": "Serving Allah alone frees a person from serving people.",
+      "set_by": "proposed"
+    },
+    {
+      "id": "christmas",
+      "when": "12-25",
+      "date_2027": "2027-12-25",
+      "occasion": "Christmas",
+      "question_ht": "Kiyès Jezi ye nan Islam?",
+      "angle_en": "Always about Jesus in Islam. A new side each year: his birth, his mother, his miracles, his message, his return.",
+      "set_by": "owner"
+    },
+    {
+      "id": "new-year-eve",
+      "when": "12-31",
+      "date_2027": "2027-12-31",
+      "occasion": "End of the year",
+      "question_ht": "Èske gen moun ki konnen sa ane k'ap vini an ap pote?",
+      "angle_en": "Only Allah knows the unseen; plan and hope.",
+      "set_by": "proposed"
+    }
+  ],
+  "left_out": "The Prophet's ﷺ birthday, 27 Rajab and mid-Sha'ban: Muslims differ on marking them, so the sheikh decides first. 14 August (Bwa Kayiman): too easy to hurt or overclaim; the 1 January post covers it."
+}

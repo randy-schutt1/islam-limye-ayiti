@@ -21,6 +21,7 @@ Fix language, length and small errors yourself in `draft.md`. Send back anything
   "new_terms": ["terms used that are not on the shared list, with their meaning; [] if none"],
   "doubt": "a point of belief you are unsure of, or null",
   "for_scholar": ["each ruling, hadith, unapproved verse or doubt, with the exact Creole words; [] if none"],
+  "for_owner": ["facts the owner should know before approving, such as disputed history, in plain English; [] if none"],
   "confidence_creole": "high | medium | low"
 }
 ```

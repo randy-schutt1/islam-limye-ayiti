@@ -1,0 +1,182 @@
+{
+  "slug": "boukman-islam-ak-revolisyon-ayisyen-an",
+  "question_ht": "Èske Boukman te Mizilman, e ki plas Islam te genyen nan Revolisyon Ayisyen an?",
+  "answer_en": "Documented: there were Muslims among the Africans enslaved in Saint-Domingue, some wrote Arabic, and a French colonel reported Arabic writings on insurgents in 1792. Debated: whether Boukman was Muslim; the case rests mostly on his name. Not shown: that Islam organised or led the revolution. Muslims were part of the people who freed themselves.",
+  "points": [
+    {
+      "point_en": "DOCUMENTED. Muslims lived among the enslaved, many from Senegambia and the Upper Guinea coast. In 1773 Du Simitiere recorded an enslaved Mandinga man writing a Quranic prayer in Arabic at Leogane; the page survives. No number is known.",
+      "support": [
+        "S1"
+      ]
+    },
+    {
+      "point_en": "REPORTED BY ONE WITNESS. In 1792 Colonel Malenfant said he found Arabic writings, believed to be prayers, on insurgents.",
+      "support": [
+        "S1"
+      ]
+    },
+    {
+      "point_en": "DEBATED. Makandal (executed 1758): trial notes describe amulets with Quranic prayers and some historians call him a Muslim; others trace his name and practice to West Central Africa.",
+      "support": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "point_en": "DEBATED. Boukman: he came from Jamaica; Diouf reads his name as 'Bookman', man of the book, and calls it likely that he was a Jamaican Muslim. No known text of his time calls him one. Eddins describes him leading an Africa-based ritual ceremony and never mentions Islam; Fick calls him an oungan.",
+      "support": [
+        "S2",
+        "S3",
+        "S6"
+      ]
+    },
+    {
+      "point_en": "DEBATED. Bwa Kayiman, August 1791: earliest written account by Dalmas, a colonist (written 1793-94, printed 1814), doesn't name Boukman. Later accounts do. All describe a pig sacrificed, which is not an Islamic act. The prayer attributed to Boukman was first printed in 1824.",
+      "support": [
+        "S7",
+        "S2",
+        "S8"
+      ]
+    },
+    {
+      "point_en": "Boukman was among the leaders of the August 1791 uprising and was killed in November 1791, before independence on 1 January 1804.",
+      "support": [
+        "S2",
+        "S9"
+      ]
+    },
+    {
+      "point_en": "Islam's own teaching: human beings come from one man and one woman, and honour is by mindfulness of Allah; stand for justice even against yourself; freeing slaves is a good deed and one use of zakat.",
+      "support": [
+        "Q 49:13",
+        "Q 4:135",
+        "Q 2:177",
+        "Q 9:60"
+      ]
+    },
+    {
+      "point_en": "Honesty: Muslims too have owned and traded slaves in history. The post must say it.",
+      "support": [
+        "S10"
+      ]
+    },
+    {
+      "point_en": "Islam did not ban slavery outright at the start: it regulated it and encouraged freeing slaves.",
+      "support": [
+        "Q 2:177",
+        "Q 9:60",
+        "S11"
+      ]
+    },
+    {
+      "point_en": "In the last decades before the revolution most arriving Africans came from West Central Africa (Kongo).",
+      "support": [
+        "S1"
+      ]
+    }
+  ],
+  "quran": [
+    {
+      "ref": "49:13",
+      "why": "One origin, no race above another."
+    },
+    {
+      "ref": "4:135",
+      "why": "Justice and true witness even against ourselves; also the reason to be honest about history."
+    },
+    {
+      "ref": "2:177",
+      "why": "Freeing slaves among the acts of true piety. Inline."
+    },
+    {
+      "ref": "9:60",
+      "why": "Zakat may be spent to free slaves. Inline."
+    }
+  ],
+  "hadith": [],
+  "rulings": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Crystal Eddins, Rituals, Runaways, and the Haitian Revolution (Cambridge, 2022), chapit 2, p. 102",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/538BA4AAEB7F376134592974930B18E0/9781009256155c2_66-108.pdf/in_the_shadow_of_death.pdf",
+      "used_for": "Muslims, Arabic writing, Malenfant, Makandal"
+    },
+    {
+      "id": "S2",
+      "title": "Crystal Eddins, menm liv la, chapit 8, p. 277, 293-296",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E5C644C8CBC40C75FB32561ADD3DC395/9781009256155c8_277-300.pdf/voices_of_liberty_the_haitian_revolution_begins.pdf",
+      "used_for": "Boukman, Bwa Kayiman, dates"
+    },
+    {
+      "id": "S3",
+      "title": "Sylviane Diouf, The Muslim Factor in the Haitian Revolution",
+      "url": "https://www.islamawareness.net/LatinAmerica/Haiti/Haiti_Article001.pdf",
+      "used_for": "The case that Boukman was Muslim"
+    },
+    {
+      "id": "S4",
+      "title": "The New Arab, Does Haiti have a hidden Muslim heritage?",
+      "url": "https://www.newarab.com/features/maroons-and-akis-does-haiti-have-hidden-muslim-heritage",
+      "used_for": "Makandal: claims and doubts; no consensus"
+    },
+    {
+      "id": "S5",
+      "title": "Early Caribbean Digital Archive, Makandal and West African Knowledge",
+      "url": "https://ecda.northeastern.edu/?p=5723",
+      "used_for": "The other reading of Makandal"
+    },
+    {
+      "id": "S6",
+      "title": "Cherif Saloum Diatta, Islam and Slave Revolts in the Caribbean: A Critical Perspective",
+      "url": "https://revues.acaref.net/wp-content/uploads/sites/3/2023/10/13-Cherif-Saloum-DIATTA.pdf",
+      "used_for": "The case against an Islamic basis; cites Fick, Rodney"
+    },
+    {
+      "id": "S7",
+      "title": "Early accounts of the Bois Caiman ceremony (Miami University)",
+      "url": "https://sites.miamioh.edu/empire/files/2026/01/1791-Early-accounts-of-the-Bois-Caiman-ceremony.pdf",
+      "used_for": "Dalmas and Ardouin"
+    },
+    {
+      "id": "S8",
+      "title": "Bois Caiman, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bois_Ca%C3%AFman",
+      "used_for": "The debate; the 1824 text of the prayer"
+    },
+    {
+      "id": "S9",
+      "title": "Independence Day (Haiti), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Independence_Day_(Haiti)",
+      "used_for": "1 January, Independence Day"
+    },
+    {
+      "id": "S10",
+      "title": "History of slavery in the Muslim world, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_slavery_in_the_Muslim_world",
+      "used_for": "Slavery in Muslim societies"
+    },
+    {
+      "id": "S11",
+      "title": "Islamic views on slavery, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Slavery_in_Islam",
+      "used_for": "Islam regulated slavery and encouraged freeing slaves; it didn't ban it at once"
+    }
+  ],
+  "reader_belief": "Boukman and Bwa Kayiman are national memory, and for many Vodou practitioners a sacred one. Many Protestants have been taught that Bwa Kayiman was a pact with the devil. Some Haitian Muslims call it 'Bwa Kay Imam'.",
+  "resistance": "A reader may feel Muslims are trying to take over the revolution or insult Vodou. Give everyone their place and overclaim nothing.",
+  "internal_links": [
+    "/atik/kisa-izlam-ye",
+    "/atik/danje-vodou",
+    "/atik/tawhid",
+    "/atik/koran-an",
+    "/poze-kesyon"
+  ],
+  "unsure": [
+    "The original texts of Malenfant, Du Simitiere and the Makandal trial were not opened; we rely on Eddins (2022).",
+    "David Geggus's articles would not open.",
+    "Whether Boukman was Muslim cannot be settled with the evidence we found.",
+    "'Bwa Kay Imam' is a modern reading; we found no early source for it, so it stays out of the post."
+  ]
+}

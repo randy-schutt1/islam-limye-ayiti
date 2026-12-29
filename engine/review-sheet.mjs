@@ -40,6 +40,7 @@ const fonts = [
   face("Sheet Quran", "amiri-quran-arabic-400-normal.woff2", "U+0020,U+0600-06FF,U+0750-077F,U+08A0-08FF"),
   face("Sheet Salawat", "amiri-arabic-400-normal.woff2", "U+FDFA"),
 ].join("");
+const ownerPoints = (review.for_owner ?? []).map((p) => `<li>${esc(p)}</li>`).join("");
 const points = (review.for_scholar ?? []).map((p) => `<li>${esc(p)}</li>`).join("");
 
 fs.writeFileSync(out, `<!doctype html><html lang="ht"><meta charset="utf-8"><title>${esc(article.title_ht)}</title>
@@ -50,12 +51,13 @@ body{font:11.5pt/1.6 "Sheet Salawat","Source Sans 3","Inter",sans-serif;color:#1
 h1{font-size:22pt;line-height:1.2;color:#0b2e8a;margin:.2em 0}h2{font-size:14pt;color:#0b2e8a;margin:1.4em 0 .3em;break-after:avoid}
 .note{color:#5a6278;font-size:10pt}figure{margin:1.2em 0;padding:1em 1.4em;background:#faf5e6;border-radius:8px;text-align:center;break-inside:avoid}
 .ar{font:19pt/2 "Sheet Quran";margin:0 0 .4em}figcaption{font-size:9.5pt;color:#5a6278}
-.points{break-before:page}.points li{margin:.6em 0}a{color:#0b2e8a}
+.points{break-inside:avoid;margin-top:2em}.points li{margin:.6em 0}a{color:#0b2e8a}
 </style>
 <p class="note">Draft for approval. Not on the site.</p>
 <h1>${esc(article.title_ht)}</h1><p class="note">${esc(article.excerpt_ht)}</p>
 ${body}
 ${article.sources?.length ? `<h2>Sous</h2><ul class="note">${article.sources.map((s) => `<li>${s.url ? `<a href="${esc(s.url)}">${esc(s.title)}</a>` : esc(s.title)}</li>`).join("")}</ul>` : ""}
+${ownerPoints ? `<section class="points"><h2>For the owner</h2><ol>${ownerPoints}</ol></section>` : ""}
 ${points ? `<section class="points"><h2>For the sheikh</h2><p>Please confirm or correct each point.</p><ol>${points}</ol></section>` : ""}
 </html>`);
 console.log(out);

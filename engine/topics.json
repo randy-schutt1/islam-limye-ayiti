@@ -1,5 +1,21 @@
 [
   {
+    "slug": "boukman-islam-ak-revolisyon-ayisyen-an",
+    "question_ht": "Èske Boukman te Mizilman, e ki plas Islam te genyen nan Revolisyon Ayisyen an?",
+    "category_slug": "kisa-izlam-ye",
+    "reader": "A Haitian celebrating independence who has heard that Boukman was Muslim, or never heard that Muslims were there.",
+    "angle_en": "Boukman and the Islamic influence on the Haitian Revolution. Say what is documented and what historians debate.",
+    "keywords": [
+      "Boukman Mizilman",
+      "Islam Revolisyon Ayisyen",
+      "Bwa Kayiman Islam"
+    ],
+    "evidence": "calendar:independence",
+    "needs_ruling": false,
+    "timing": "2027-01-01",
+    "status": "awaiting-approval"
+  },
+  {
     "slug": "eske-gen-moun-ki-konnen-sa-ane-2027-la-ap-pote",
     "question_ht": "Èske gen moun ki konnen sa ane 2027 la ap pote?",
     "category_slug": "kiyes-allah-ye",

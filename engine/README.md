@@ -22,11 +22,15 @@ Two posts a day, one per run (owner, 2026-12-28). **Switched off until the owner
 
 The listener runs once each morning, before the first post, when `listening_enabled` is `true`. The brief goes to the owner and feeds the topic finder. It has no link to publishing: a post that comes from a brief passes the same review and approvals as any other. A post about current events also needs its facts checked again on the day it goes out; the publisher holds it back if they have changed.
 
+## Yearly calendar
+
+`engine/calendar.json` holds topics tied to a date. The owner fixed three (2026-12-28): 1 January is about Boukman and the Islamic influence on the Haitian Revolution, Easter about the crucifixion in Islam, and 25 December always about Jesus in Islam. The others are proposals until the owner says yes. A post with a date takes one of that day's two places and goes to its approvers 14 days ahead.
+
 ## One run
 
-1. **Publish.** If a post is `approved` in `topics.json`, take the oldest and run the publisher on it. One per run, so approved posts go out evenly.
+1. **Publish.** If a post is `approved` in `topics.json`, run the publisher on it: first one whose `timing` is today, otherwise the oldest without a later date. A post never goes out before its `timing`. One per run, so approved posts go out evenly.
 2. **Refill.** If fewer than 14 topics are `ready` (a week's worth), run the topic finder.
-3. **Write one.** Skip this if 6 posts are already `awaiting-approval`. Take the first `ready` topic and run agents 2, 3, 4 in order. The reviewer sends it back to the writer at most twice; after that, set the topic to `needs-owner` and leave it.
+3. **Write one.** Skip this if 6 posts are already `awaiting-approval`. Take the `ready` topic with the nearest `timing`, otherwise the first, and run agents 2, 3, 4 in order. The reviewer sends it back to the writer at most twice; after that, set the topic to `needs-owner` and leave it.
 4. `node engine/engine.mjs build <slug>` puts in the sheikh's Quran wording and saves the post as a **draft** the site does not show. It prints who has to approve.
 5. Run the promoter. Its texts are drafts too.
 6. Commit, set the topic to `awaiting-approval`, and send the owner one message a day with every waiting post, each as a PDF made from `node engine/review-sheet.mjs <slug> <file.html>`. Mark the ones the sheikh must see.

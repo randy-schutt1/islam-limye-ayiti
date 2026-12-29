@@ -1,0 +1,50 @@
+{
+  "verdict": "pass",
+  "fixed": [
+    "1804 line: declared independence (slavery had been abolished earlier, from 1793). [zansèt nou yo te deklare yo lib. → zansèt nou yo te deklare peyi a endepandan.]",
+    "More natural Creole. [pa gen prèv ki fèmen kesyon an → pa gen prèv ki regle kesyon an]",
+    "'Anpil nan' overstated: Eddins has them third largest group early in the century, with Kongolese later the majority. [Anpil nan Afriken yo te mennen Sendomeng te soti → Yon pati nan Afriken yo te mennen Sendomeng te soti]",
+    "Source says he recorded that the man wrote it, not that he watched. [yon vizitè ki te rele Du Simitière te wè yon nonm Mandeng, ki te nan esklavaj, ekri yon priyè Kor'an an an arab. → yon vizitè ki te rele Du Simitière te note yon nonm Mandeng, ki te nan esklavaj, te ekri yon priyè Kor'an an an arab.]",
+    "Writings were in sacks (macoutes) the rebels carried. [te rapòte li jwenn ekriti arab sou kèk konbatan. Yo te panse se te priyè. → te rapòte li jwenn ekriti arab nan sak kèk konbatan te pote. Yo te panse se te priyè.]",
+    "As Diatta cites Fick (p. 92), Boukman was 'reputed' to be an oungan; she isn't shown rejecting the Muslim reading. [Lòt istoryen, tankou Carolyn Fick, prezante l kòm yon oungan. → Gen lòt ki pale de li yon lòt jan: istoryèn Carolyn Fick rapòte yo te konnen l kòm yon oungan.]",
+    "Removed 'paske': Diouf's argument is that he knew Arabic, not the trial notes. [Gen istoryen ki di li te Mizilman, paske nòt pwosè li pale de pwoteksyon ki te gen priyè Kor'an ladan yo. → Gen istoryen ki di li te Mizilman. Nòt pwosè li pale de pwoteksyon ki te gen priyè Kor'an ladan yo.]",
+    "Limited the claim to the ceremony account; added publication date (S7). [e li pa site non Boukman. → e li pa site non Boukman nan resi seremoni an. Liv li a parèt an 1814 sèlman.]",
+    "Source says 'thought to be the earliest version'. [Priyè yo di Boukman te fè a parèt nan yon liv an 1824 sèlman. → Pou priyè yo di Boukman te fè a, premye vèsyon nou konnen an parèt nan yon liv an 1824.]",
+    "Racism justified the system; saying it was its base was too simple. [te chita sou yon manti: → t'ap chèche jistifye tèt li ak yon manti:]",
+    "Now says what 49:13 says, including its positive half. [se pa koulè, peyi oswa lajan ki bay yon moun valè. → se pa koulè, peyi oswa lajan ki fè yon moun pi nòb pase yon lòt. Se lakrentif pou Li.]",
+    "Describes the verse instead of stating a ruling; shared-list form of zakat. [Li pèmèt tou yo sèvi ak zakat, charite obligatwa a, pou sa (9:60). → Li site sa tou pami bagay zakat (charite obligatwa) sèvi pou yo (9:60).]",
+    "Second review: 'yon sèl kou' (my earlier wording) implied a later ban; S11 says the Quran did not abolish slavery. [Islam pa t entèdi esklavaj yon sèl kou. → Islam pa t entèdi esklavaj.]",
+    "Second review: Grammar. [te note yon nonm Mandeng, ki te nan esklavaj, te ekri → te note ke yon nonm Mandeng ki te nan esklavaj te ekri]",
+    "Second review: Tense. [ki pa kwè seremoni an te fèt. → ki pa t kwè seremoni an te fèt.]"
+  ],
+  "changes": [],
+  "has_ruling": false,
+  "new_terms": [
+    "oungan: Vodou priest",
+    "Mandeng: Mandinga/Mandinka people",
+    "Sendomeng: Saint-Domingue",
+    "Seneganbi: Senegambia"
+  ],
+  "doubt": null,
+  "for_scholar": [
+    "\"Islam pa t entèdi esklavaj. Li te mete règ sou li, e li te ankouraje moun libere esklav.\"",
+    "\"Li site sa tou pami bagay zakat (charite obligatwa) sèvi pou yo (9:60).\"",
+    "\"Ansyen resi yo pale de yon kochon yo te touye. Sa pa yon pratik Islam.\"",
+    "\"Nòt pwosè li pale de pwoteksyon ki te gen priyè Kor'an ladan yo.\" The post reports these amulets as history and gives no judgement on them. Is that enough?"
+  ],
+  "for_owner": [
+    "The case that Boukman was Muslim rests mainly on his name. Diouf, who makes the case, says only that it is 'likely'. We found no text from his time that calls him Muslim.",
+    "The 1773 page from Leogane is captioned a gris-gris, a protective amulet, in the historian Eddins's book. The post calls it a Quranic prayer, as Eddins's text does, but does not mention the amulet.",
+    "The post says one historian, Hoffmann, did not believe the Bwa Kayiman ceremony took place. Some readers may be hurt by that sentence.",
+    "The post says plainly that Islam did not ban slavery, but regulated it and encouraged freeing slaves. The sheikh should approve that line.",
+    "'Bwa Kay Imam' is left out because we found no early source for it. Some Muslim readers may ask about it."
+  ],
+  "not_verified": [
+    "Fick 1990 p. 92 was read only as cited by Diatta.",
+    "Malenfant, Du Simitiere, Madiou and the Makandal trial notes: secondary sources only.",
+    "The 1824 book (Dumesle): Wikipedia only.",
+    "S1-S7 were read through a web reader that summarises, not as page images; Eddins's footnotes were not seen.",
+    "S11 was not opened by the reviewer; its content is as reported by the coordinator."
+  ],
+  "confidence_creole": "medium"
+}
