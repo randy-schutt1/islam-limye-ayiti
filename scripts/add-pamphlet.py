@@ -12,12 +12,11 @@ The cover image is never changed: no cropping, retouching, text, boxes or
 stamps. It is only saved at a smaller size.
 
 Signed off by the sheikh (--approved-on): files go to public/bwochi/ and
-lib/content/pamphlets/, and the live site shows them on its next deploy.
+lib/content/pamphlets/.
 
 Not signed off yet (--draft): everything goes to drafts/bwochi/, with a draft
-stamp on every text panel. The live site never includes that folder; previews and
-`pnpm dev` do. This repo is public, though, so a pushed draft can still be read
-on GitHub. Approving a pamphlet later removes its draft.
+stamp on every text panel. The site shows it, labelled as a draft. Approving a
+pamphlet later removes its draft.
 
   pip install pymupdf pillow
   python3 scripts/add-pamphlet.py ki-moun-ki-allah final.pdf --cover cover.png \
@@ -145,7 +144,7 @@ def main():
     state = ap.add_mutually_exclusive_group(required=True)
     state.add_argument("--approved-on", type=datetime.date.fromisoformat,
                        help="date the sheikh signed it off, YYYY-MM-DD")
-    state.add_argument("--draft", action="store_true", help="not signed off yet: keep it off the live site")
+    state.add_argument("--draft", action="store_true", help="not signed off yet: stamp and label it as a draft")
     a = ap.parse_args()
 
     if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", a.slug):

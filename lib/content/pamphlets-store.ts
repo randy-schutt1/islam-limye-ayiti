@@ -17,7 +17,7 @@ export type Pamphlet = {
 };
 
 const APPROVED_DIR = path.join(process.cwd(), "lib", "content", "pamphlets");
-// Filled by scripts/copy-drafts.mjs, which skips production builds.
+// Filled by scripts/copy-drafts.mjs. Shown with a draft label.
 const DRAFTS_DIR = path.join(process.cwd(), "public", "bwochi-bouyon");
 
 async function readDir(dir: string): Promise<Pamphlet[]> {
@@ -35,7 +35,7 @@ async function readDir(dir: string): Promise<Pamphlet[]> {
 export async function getPamphlets(): Promise<Pamphlet[]> {
   const [approved, drafts] = await Promise.all([
     readDir(APPROVED_DIR),
-    process.env.VERCEL_ENV === "production" ? [] : readDir(DRAFTS_DIR),
+    readDir(DRAFTS_DIR),
   ]);
   return [...approved, ...drafts].sort((a, b) => a.sort_order - b.sort_order);
 }
