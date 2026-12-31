@@ -91,11 +91,10 @@ PDF (the cover, then one panel per page), a smaller print PDF, the cover picture
 and the entry that puts it at the top of `/resous`. Cover images are used whole
 and never changed.
 
-- `--draft`: saved in `drafts/bwochi/` with a stamp on every text panel. Shown in
-  previews and `pnpm dev`, never on the live site. This repo is public, so
-  pushed drafts can still be read on GitHub.
-- `--approved-on YYYY-MM-DD`: use once the sheikh has signed it off. It goes
-  live on the next production deploy, and its draft is removed.
+- `--draft`: saved in `drafts/bwochi/` with a stamp on every text panel. The site
+  shows it with the label "Bouyon: poko apwouve".
+- `--approved-on YYYY-MM-DD`: use once the sheikh has signed it off. It
+  replaces the draft and loses the label.
 
 ## Adding a book
 

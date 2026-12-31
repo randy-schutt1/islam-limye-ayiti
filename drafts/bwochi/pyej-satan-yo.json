@@ -5,10 +5,10 @@
   "sort_order": 31,
   "approved_on": null,
   "pages": 6,
-  "phone_bytes": 147502,
-  "print_bytes": 544800,
+  "phone_bytes": 526152,
+  "print_bytes": 949280,
   "cover": {
     "width": 336,
-    "height": 504
+    "height": 771
   }
 }

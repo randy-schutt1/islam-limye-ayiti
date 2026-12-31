@@ -12,12 +12,11 @@ The cover image is never changed: no cropping, retouching, text, boxes or
 stamps. It is only saved at a smaller size.
 
 Signed off by the sheikh (--approved-on): files go to public/bwochi/ and
-lib/content/pamphlets/, and the live site shows them on its next deploy.
+lib/content/pamphlets/.
 
 Not signed off yet (--draft): everything goes to drafts/bwochi/, with a draft
-stamp on every text panel. The live site never includes that folder; previews and
-`pnpm dev` do. This repo is public, though, so a pushed draft can still be read
-on GitHub. Approving a pamphlet later removes its draft.
+stamp on every text panel. The site shows it, labelled as a draft. Approving a
+pamphlet later removes its draft.
 
   pip install pymupdf pillow
   python3 scripts/add-pamphlet.py ki-moun-ki-allah final.pdf --cover cover.png \
@@ -54,7 +53,7 @@ def shrink_photos(doc, dpi):
                 widest[info["xref"]] = max(shown, widest.get(info["xref"], 0))
     for xref, inches in widest.items():
         kind = doc.xref_get_key(xref, "Filter")[1]
-        lossless = kind == "/FlateDecode"  # how the cover is stored
+        lossless = kind == "/FlateDecode"
         if kind != "/DCTDecode" and not lossless:
             continue
         if lossless:
@@ -68,11 +67,13 @@ def shrink_photos(doc, dpi):
             image = Image.open(io.BytesIO(doc.xref_stream_raw(xref)))
         if image.mode not in ("RGB", "L"):
             continue
-        # The cover keeps all its pixels; only the background wash gets smaller.
-        scale = 1 if lossless else min(1, inches * dpi / image.width)
+        # The cover keeps all its pixels; only the background wash, which spans
+        # the whole sheet, gets smaller.
+        is_cover = lossless or inches < 5
+        scale = 1 if is_cover else min(1, inches * dpi / image.width)
         image = image.resize((round(image.width * scale), round(image.height * scale)), Image.LANCZOS)
         data = io.BytesIO()
-        image.save(data, "JPEG", quality=92 if lossless else 72, optimize=True)
+        image.save(data, "JPEG", quality=88 if is_cover else 72, optimize=True)
         if data.tell() >= len(doc.xref_stream_raw(xref)):
             continue
         doc.update_stream(xref, data.getvalue(), compress=False)
@@ -143,7 +144,7 @@ def main():
     state = ap.add_mutually_exclusive_group(required=True)
     state.add_argument("--approved-on", type=datetime.date.fromisoformat,
                        help="date the sheikh signed it off, YYYY-MM-DD")
-    state.add_argument("--draft", action="store_true", help="not signed off yet: keep it off the live site")
+    state.add_argument("--draft", action="store_true", help="not signed off yet: stamp and label it as a draft")
     a = ap.parse_args()
 
     if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", a.slug):
