@@ -2,6 +2,7 @@ import Link from "next/link";
 import { MessageCircle } from "lucide-react";
 import { Logo } from "@/components/shared/logo";
 import { NAV_PUBLIC } from "@/lib/constants";
+import { MobileNav } from "@/components/marketing/mobile-nav";
 import { LangDropdown } from "@/components/shared/lang-dropdown";
 
 export function SiteHeader() {
@@ -15,7 +16,7 @@ export function SiteHeader() {
           <Logo variant="onLight" size="sm" className="sm:hidden" />
           <Logo variant="onLight" size="md" className="hidden sm:inline-flex" />
         </Link>
-        <nav aria-label="Navigasyon prensipal" className="hidden md:block">
+        <nav aria-label="Navigasyon prensipal" className="hidden lg:block">
           <ul className="flex items-center gap-8 text-sm font-extrabold text-royal-900">
             {NAV_PUBLIC.map((item) => (
               <li key={item.href} className="relative">
@@ -32,7 +33,7 @@ export function SiteHeader() {
             ))}
           </ul>
         </nav>
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2 sm:gap-3">
           <LangDropdown />
           <Link
             href="/poze-kesyon"
@@ -41,6 +42,7 @@ export function SiteHeader() {
             <MessageCircle className="h-4 w-4" aria-hidden />
             <span className="sr-only sm:not-sr-only">Poze Kesyon</span>
           </Link>
+          <MobileNav className="lg:hidden" />
         </div>
       </div>
     </header>
