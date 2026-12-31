@@ -41,3 +41,6 @@ package.json.tmp
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# copied from drafts/ at build time
+/public/bwochi-bouyon/

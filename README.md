@@ -78,6 +78,24 @@ wiring the database.
    ```
 4. Save as draft, then Publish.
 
+## Adding a pamphlet
+
+```bash
+pip install pymupdf pillow
+python3 scripts/add-pamphlet.py ki-moun-ki-allah final.pdf --cover cover.png \
+  --title "Ki moun ki Allah?" --description "..." --order 1 --draft
+```
+
+From the two-sided folded sheet and the original cover image it makes a phone
+PDF (the cover, then one panel per page), a smaller print PDF, the cover picture
+and the entry that puts it at the top of `/resous`. Cover images are used whole
+and never changed.
+
+- `--draft`: saved in `drafts/bwochi/` with a stamp on every text panel. The site
+  shows it with the label "Bouyon: poko apwouve".
+- `--approved-on YYYY-MM-DD`: use once the sheikh has signed it off. It
+  replaces the draft and loses the label.
+
 ## Project structure (abbreviated)
 
 ```
