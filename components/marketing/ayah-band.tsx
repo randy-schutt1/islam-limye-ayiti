@@ -29,10 +29,10 @@ export function AyahBand() {
           </span>
           <div>
             <p className="font-display text-2xl font-extrabold leading-snug text-white md:text-[1.65rem]">
-              “Vrèmanvre, relijyon devan Allah se Izlam.”
+              “Anverite, relijyon ki akseptab bò kote Allah se Islam (soumisyon nèt a Allah).”
             </p>
             <p className="mt-1 text-sm font-extrabold text-white/85">
-              (Koran 3:19)
+              (Kor&apos;an 3:19)
             </p>
           </div>
         </div>

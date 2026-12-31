@@ -332,9 +332,9 @@ Admin check: `(select role from profiles where id = auth.uid()) = 'admin'`.
 Sections, in order:
 
 1. **Hero (split layout)**
-   - Left (60%): H1 `Byenvini sou chemen verite ak limyè.` + sub `Yon espas kalm pou aprann sou Izlam, an kreyòl, san presyon.` + two CTAs.
+   - Left (60%): H1 `Byenvini sou chemen verite ak limyè.` + sub `Yon espas kalm pou aprann sou Islam, an kreyòl, san presyon.` + two CTAs.
    - Right (40%): cinematic image — Haitian coastline at golden hour, soft overlay. Use `next/image` with `priority`. Aspect ratio 4:5 on desktop, full-width on mobile (hero stacks vertically below `md`).
-   - CTAs: primary `Kisa Izlam ye?` → `/kisa-izlam-ye`. Secondary `Gade kijan sa fonksyone` → smooth-scroll to "How it works" section.
+   - CTAs: primary `Kisa Islam ye?` → `/kisa-izlam-ye`. Secondary `Gade kijan sa fonksyone` → smooth-scroll to "How it works" section.
    - Background: `bg-cream`. No gradient.
 
 2. **Trust strip** — three short signals in a row (icon + 2-word label). E.g. `Pawòl klè`, `Repons onèt`, `San jijman`. No logos.
@@ -410,7 +410,7 @@ Sections:
 
 3 columns + bottom row:
 - Col 1: brand logo + tagline.
-- Col 2: navigation (Kisa Izlam ye, Chemen, Atik, Kesyon).
+- Col 2: navigation (Kisa Islam ye, Chemen, Atik, Kesyon).
 - Col 3: secondary (Kontak, Poze kesyon, Konsènan).
 - Bottom row: `© 2026 Islam — La Lumière d'Haïti` + language switcher (stub) + small Haitian-flag color accent (thin 3px line, blue/red).
 
@@ -592,23 +592,23 @@ NEXT_PUBLIC_SITE_URL=http://localhost:3000
 
 | # | Slug | Title (HT) | One-line description (HT) |
 |---|---|---|---|
-| 01 | `kisa-izlam-ye` | Kisa Izlam ye? | Yon entwodiksyon senp ak klè. |
+| 01 | `kisa-izlam-ye` | Kisa Islam ye? | Yon entwodiksyon senp ak klè. |
 | 02 | `kiyes-allah-ye` | Kiyès Allah ye? | Kreyatè a, sèl Bondye a. |
-| 03 | `poukisa-nou-egziste` | Poukisa nou egziste? | Sans lavi a, selon Izlam. |
+| 03 | `poukisa-nou-egziste` | Poukisa nou egziste? | Sans lavi a, selon Islam. |
 | 04 | `tawhid` | Ki sa ki Tawhid? | Inite Bondye — kè a nan lafwa a. |
 | 05 | `pwofet-muhammad` | Kiyès Pwofèt Muhammad ﷺ ye? | Lavi l, mesaj li, karaktè li. |
 | 06 | `koran-an` | Koran an | Liv Bondye voye bay limanite. |
-| 07 | `apre-lanmo` | Apre lanmò | Sa Izlam di sou lavi etènèl. |
-| 08 | `jezi-nan-izlam` | Jezi nan Izlam | Yon pwofèt nou renmen anpil. |
+| 07 | `apre-lanmo` | Apre lanmò | Sa Islam di sou lavi etènèl. |
+| 08 | `jezi-nan-izlam` | Jezi nan Islam | Yon pwofèt nou renmen anpil. |
 | 09 | `danje-vodou` | Danje Vodou | Yon konvèsasyon respektye sou laverite. |
-| 10 | `ere-sou-izlam` | Erè sou Izlam | Klarifikasyon ak verite. |
-| 11 | `hijab` | Hijab nan Izlam | Sa li ye, sa li pa ye. |
-| 12 | `dwa-fanm` | Dwa fanm nan Izlam | Diyite, respè, ak lajistis. |
+| 10 | `ere-sou-izlam` | Erè sou Islam | Klarifikasyon ak verite. |
+| 11 | `hijab` | Hijab nan Islam | Sa li ye, sa li pa ye. |
+| 12 | `dwa-fanm` | Dwa fanm nan Islam | Diyite, respè, ak lajistis. |
 
 ### 11.3 Hero copy
 - H1: `Byenvini sou chemen verite ak limyè.`
-- Sub: `Yon espas kalm pou aprann sou Izlam, an kreyòl, san presyon.`
-- CTA 1: `Kisa Izlam ye?`
+- Sub: `Yon espas kalm pou aprann sou Islam, an kreyòl, san presyon.`
+- CTA 1: `Kisa Islam ye?`
 - CTA 2: `Gade kijan sa fonksyone`
 
 ### 11.4 Trust strip
@@ -621,20 +621,20 @@ NEXT_PUBLIC_SITE_URL=http://localhost:3000
 1. **Q:** Èske Mizilman adore Pwofèt Muhammad ﷺ?
    **A:** Non. Mizilman adore sèlman Allah. Pwofèt Muhammad ﷺ se yon mesaje — yon moun Bondye chwazi pou pote mesaj la. Nou respekte l, men nou pa adore l.
 
-2. **Q:** Èske Izlam kont Jezi?
-   **A:** Pa ditou. Mizilman renmen Jezi (Issa ﷺ) anpil. Nou kwè li te yon gwo pwofèt, ne nan yon vyèj (Mari), e li te fè mirak. Diferans la se sou ki sa li ye — Izlam di li se yon pwofèt, pa Bondye.
+2. **Q:** Èske Islam kont Jezi?
+   **A:** Pa ditou. Mizilman renmen Jezi (Issa ﷺ) anpil. Nou kwè li te yon gwo pwofèt, ne nan yon vyèj (Mari), e li te fè mirak. Diferans la se sou ki sa li ye — Islam di li se yon pwofèt, pa Bondye.
 
 3. **Q:** Èske fanm oblije mete hijab?
-   **A:** Hijab se yon kòmandman nan Izlam pou fanm Mizilman. Men, lafwa kòmanse nan kè a. Pèsonn pa ka fòse yon moun. Anpil fanm chwazi mete l ak fyète kòm yon ekspresyon lafwa yo.
+   **A:** Hijab se yon kòmandman nan Islam pou fanm Mizilman. Men, lafwa kòmanse nan kè a. Pèsonn pa ka fòse yon moun. Anpil fanm chwazi mete l ak fyète kòm yon ekspresyon lafwa yo.
 
-4. **Q:** Èske Vodou ak Izlam menm bagay?
-   **A:** Non. Yo trè diferan. Vodou gen plizyè lwa ak espri. Izlam ansenye gen yon sèl Bondye, Allah, ki pa gen patnè. Nou pa jije moun ki pratike Vodou — nou jis envite yo dekouvri yon lòt chemen.
+4. **Q:** Èske Vodou ak Islam menm bagay?
+   **A:** Non. Yo trè diferan. Vodou gen plizyè lwa ak espri. Islam ansenye gen yon sèl Bondye, Allah, ki pa gen patnè. Nou pa jije moun ki pratike Vodou — nou jis envite yo dekouvri yon lòt chemen.
 
 5. **Q:** Èske Mizilman kwè nan Bib la?
    **A:** Mizilman kwè Bondye te voye liv anvan Koran an — Tora a (bay Moyiz), Zabour la (bay David), Enjil la (bay Jezi). Men nou kwè mesaj orijinal yo te chanje ak tan. Koran an se dènye revelasyon an, kenbe nan fòm orijinal li.
 
-6. **Q:** Èske Izlam vyolan?
-   **A:** Non. Pawòl "Izlam" vle di "lapè" e "soumisyon ak Bondye". Aksyon kèk moun pa reprezante relijyon an. Koran an di: "Pa gen okenn fòs nan relijyon" (2:256).
+6. **Q:** Èske Islam vyolan?
+   **A:** Non. Pawòl "Islam" vle di "lapè" e "soumisyon ak Bondye". Aksyon kèk moun pa reprezante relijyon an. Koran an di: "Pa gen okenn fòs nan relijyon" (2:256).
 
 7. **Q:** Kijan yon moun vin Mizilman?
    **A:** Yon sèl deklarasyon ki rele Shahada: "Mwen temwaye gen yon sèl Bondye, Allah, e Muhammad ﷺ se mesaje l." Sa a se kòmansman an. Tout rès la se aprantisaj.
@@ -642,11 +642,11 @@ NEXT_PUBLIC_SITE_URL=http://localhost:3000
 8. **Q:** Èske Mizilman gen menm Bondye ak Kretyen ak Jwif?
    **A:** Wi. "Allah" se tradiksyon arab pou "Bondye" — menm pawòl Kretyen Arab itilize lè yo lapriyè. Nou tout adore Bondye Abraram nan.
 
-9. **Q:** Kisa lapriyè a ye nan Izlam?
+9. **Q:** Kisa lapriyè a ye nan Islam?
    **A:** Mizilman fè salat senk fwa pa jou. Se yon kontak dirèk ak Allah, san entèmedyè. Li gen mouvman ak pawòl espesifik, men kè a se sa ki konte plis.
 
-10. **Q:** Èske Izlam aksepte Ayisyen?
-    **A:** Wi, san kondisyon. Izlam pa gen nasyon. Pwofèt la ﷺ te di: "Yon Arab pa siperyè a yon non-Arab, sof nan krent Bondye." Tout moun egal devan Allah.
+10. **Q:** Èske Islam aksepte Ayisyen?
+    **A:** Wi, san kondisyon. Islam pa gen nasyon. Pwofèt la ﷺ te di: "Yon Arab pa siperyè a yon non-Arab, sof nan krent Bondye." Tout moun egal devan Allah.
 
 ### 11.6 Seed article skeletons
 

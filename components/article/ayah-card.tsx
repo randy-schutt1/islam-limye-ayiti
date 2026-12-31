@@ -11,7 +11,7 @@ export function AyahCard({
   variant?: "ayah" | "hadith";
   className?: string;
 }) {
-  const label = variant === "hadith" ? "Hadith" : "Koran";
+  const label = variant === "hadith" ? "Hadith" : "Kor'an";
   return (
     <figure
       className={cn(

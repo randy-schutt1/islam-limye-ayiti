@@ -15,7 +15,7 @@ const tabs = [
   { label: "Fondasyon", icon: Sparkles },
   { label: "Kwayans", icon: ShieldQuestion },
   { label: "Kesyon Enpòtan", icon: CircleHelp },
-  { label: "Fanm nan Izlam", icon: HandHeart },
+  { label: "Fanm nan Islam", icon: HandHeart },
   { label: "Aksyon", icon: Users },
 ];
 

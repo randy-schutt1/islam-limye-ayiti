@@ -63,7 +63,7 @@ export default function OG() {
               maxWidth: 800,
             }}
           >
-            Yon espas kalm pou aprann sou Izlam, an kreyòl, san presyon.
+            Yon espas kalm pou aprann sou Islam, an kreyòl, san presyon.
           </div>
         </div>
 

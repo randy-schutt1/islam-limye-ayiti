@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 
 export const metadata = buildMetadata({
   title: "Kesyon ak repons",
-  description: "Repons onèt ak kalm sou kesyon pi komen sou Izlam.",
+  description: "Repons onèt ak kalm sou kesyon pi komen sou Islam.",
   path: "/kesyon",
 });
 

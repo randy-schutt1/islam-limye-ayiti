@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s · Islam Limyè Ayiti",
   },
   description:
-    "Yon espas kalm pou aprann sou Izlam, an kreyòl, san presyon.",
+    "Yon espas kalm pou aprann sou Islam, an kreyòl, san presyon.",
   metadataBase: new URL(SITE_URL),
 };
 

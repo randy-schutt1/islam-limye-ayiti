@@ -7,9 +7,9 @@ import { buildMetadata } from "@/lib/seo";
 import { ArrowRight } from "lucide-react";
 
 export const metadata = buildMetadata({
-  title: "Kisa Izlam ye?",
+  title: "Kisa Islam ye?",
   description:
-    "Yon entwodiksyon kalm ak klè sou sa Izlam reyèlman ye — pou Ayisyen ki kirye.",
+    "Yon entwodiksyon kalm ak klè sou sa Islam reyèlman ye — pou Ayisyen ki kirye.",
   path: "/kisa-izlam-ye",
 });
 
@@ -29,7 +29,7 @@ export default async function KisaIzlamYePage() {
           Entwodiksyon
         </p>
         <h1 className="font-display text-4xl leading-[1.05] tracking-tight text-ink md:text-6xl">
-          Kisa Izlam ye?
+          Kisa Islam ye?
         </h1>
         <p className="mt-6 max-w-2xl text-lg text-muted">
           Pa gen presyon. Pa gen jijman. Pran tan w pou li, pou poze kesyon, e

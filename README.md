@@ -1,6 +1,6 @@
 # Islam — La Lumière d'Ayiti
 
-Yon espas kalm pou aprann sou Izlam, an kreyòl, san presyon. A calm, premium
+Yon espas kalm pou aprann sou Islam, an kreyòl, san presyon. A calm, premium
 dawah platform in Haitian Creole.
 
 ## Tech stack
