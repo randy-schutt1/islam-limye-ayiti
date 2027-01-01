@@ -96,6 +96,22 @@ and never changed.
 - `--approved-on YYYY-MM-DD`: use once the sheikh has signed it off. It
   replaces the draft and loses the label.
 
+## Adding a book
+
+Books live at `/liv/<slug>`, with a card on `/resous`. The importer reads the
+book's own web version (`index.html` and `img/`):
+
+```bash
+pip install beautifulsoup4
+python3 scripts/import-book.py byenveni-nan-islam path/to/web --draft --only p1c05
+```
+
+- `--draft`: saved in `drafts/liv/`. Shown in previews and `pnpm dev` with a
+  notice, never on the live site. This repo is public, so use `--only` to keep
+  the other chapters' text out of it.
+- `--approved-on YYYY-MM-DD`: after the sheikh signs the book off. The live site
+  shows it on the next deploy, and the draft is removed.
+
 ## Project structure (abbreviated)
 
 ```

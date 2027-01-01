@@ -1,0 +1,471 @@
+{
+  "slug": "byenveni-nan-islam",
+  "title": "Byenveni nan Islam",
+  "subtitle": "Gid senp pou nouvo Mizilman yo",
+  "cover_alt": "Yon chemen ki monte nan mòn rive nan yon moske, bò lanmè a.",
+  "approved_on": null,
+  "parts": [
+    {
+      "title": "Kòmanse isit la",
+      "image": null,
+      "chapters": [
+        {
+          "id": "howto",
+          "slug": "kijan-pou-ou-sevi-ak-liv-sa-a",
+          "title": "Kijan pou ou sèvi ak liv sa a",
+          "number": null,
+          "ready": false
+        },
+        {
+          "id": "pron",
+          "slug": "kijan-pou-ou-li-pawol-arab-yo",
+          "title": "Kijan pou ou li pawòl arab yo",
+          "number": null,
+          "ready": false
+        }
+      ],
+      "number": null
+    },
+    {
+      "title": "Premye pa ou nan Islam",
+      "image": "part1.jpg",
+      "chapters": [
+        {
+          "id": "p1c01",
+          "slug": "byenveni-nan-islam",
+          "title": "Byenveni nan Islam",
+          "number": 1,
+          "ready": false
+        },
+        {
+          "id": "p1c02",
+          "slug": "shahada-a",
+          "title": "Shahada a",
+          "number": 2,
+          "ready": false
+        },
+        {
+          "id": "p1c03",
+          "slug": "kiyes-allah-ye",
+          "title": "Kiyès Allah ye?",
+          "number": 3,
+          "ready": false
+        },
+        {
+          "id": "p1c04",
+          "slug": "kiyes-mouhammad-ye",
+          "title": "Kiyès Mouhammad ﷺ ye?",
+          "number": 4,
+          "ready": false
+        },
+        {
+          "id": "p1c05",
+          "slug": "senk-pilye-islam-yo",
+          "title": "Senk pilye Islam yo",
+          "number": 5,
+          "ready": true
+        },
+        {
+          "id": "p1c06",
+          "slug": "yon-nouvo-depa",
+          "title": "Yon nouvo depa",
+          "number": 6,
+          "ready": false
+        },
+        {
+          "id": "p1c07",
+          "slug": "premye-semen-ou",
+          "title": "Premye semèn ou",
+          "number": 7,
+          "ready": false
+        },
+        {
+          "id": "p1c08",
+          "slug": "pale-ak-fanmi-ou",
+          "title": "Pale ak fanmi ou",
+          "number": 8,
+          "ready": false
+        },
+        {
+          "id": "p1c09",
+          "slug": "kote-pou-ou-poze-kesyon-ou",
+          "title": "Kote pou ou poze kesyon ou",
+          "number": 9,
+          "ready": false
+        }
+      ],
+      "number": 1
+    },
+    {
+      "title": "Pwòpte ak priyè a",
+      "image": "part2.jpg",
+      "chapters": [
+        {
+          "id": "p2c01",
+          "slug": "pwop-pou-priye-a",
+          "title": "Pwòp pou priyè a",
+          "number": 10,
+          "ready": false
+        },
+        {
+          "id": "p2c02",
+          "slug": "woudou-etap-pa-etap",
+          "title": "Woudou, etap pa etap",
+          "number": 11,
+          "ready": false
+        },
+        {
+          "id": "p2c03",
+          "slug": "ghousoul-gwo-beny-lan",
+          "title": "Ghousoul, gwo beny lan",
+          "number": 12,
+          "ready": false
+        },
+        {
+          "id": "p2c04",
+          "slug": "le-pa-gen-dlo",
+          "title": "Lè pa gen dlo",
+          "number": 13,
+          "ready": false
+        },
+        {
+          "id": "p2c05",
+          "slug": "pare-pou-priye-a",
+          "title": "Pare pou priyè a",
+          "number": 14,
+          "ready": false
+        },
+        {
+          "id": "p2c06",
+          "slug": "kijan-pou-ou-fe-priye",
+          "title": "Kijan pou ou fè priyè",
+          "number": 15,
+          "ready": false
+        },
+        {
+          "id": "p2c07",
+          "slug": "al-fatiha-ak-ti-sourat-yo",
+          "title": "Al-Fatiha ak ti sourat yo",
+          "number": 16,
+          "ready": false
+        },
+        {
+          "id": "p2c08",
+          "slug": "ere-ak-priye-ou-manke",
+          "title": "Erè ak priyè ou manke",
+          "number": 17,
+          "ready": false
+        },
+        {
+          "id": "p2c09",
+          "slug": "priye-ansanm-ak-jou-vandredi",
+          "title": "Priyè ansanm ak jou vandredi",
+          "number": 18,
+          "ready": false
+        },
+        {
+          "id": "p2c10",
+          "slug": "le-ou-malad-oswa-an-vwayaj",
+          "title": "Lè ou malad oswa an vwayaj",
+          "number": 19,
+          "ready": false
+        },
+        {
+          "id": "p2c11",
+          "slug": "pou-fanm-yo",
+          "title": "Pou fanm yo",
+          "number": 20,
+          "ready": false
+        }
+      ],
+      "number": 2
+    },
+    {
+      "title": "Sa Mizilman kwè",
+      "image": "part3.jpg",
+      "chapters": [
+        {
+          "id": "p3c01",
+          "slug": "tawhid-allah-se-youn-sel",
+          "title": "Tawhid: Allah se Youn sèl",
+          "number": 21,
+          "ready": false
+        },
+        {
+          "id": "p3c02",
+          "slug": "kisa-adorasyon-ye",
+          "title": "Kisa adorasyon ye?",
+          "number": 22,
+          "ready": false
+        },
+        {
+          "id": "p3c03",
+          "slug": "shirk-sa-pou-ou-kite",
+          "title": "Shirk: sa pou ou kite",
+          "number": 23,
+          "ready": false
+        },
+        {
+          "id": "p3c04",
+          "slug": "bel-non-allah-yo",
+          "title": "Bèl non Allah yo",
+          "number": 24,
+          "ready": false
+        },
+        {
+          "id": "p3c05",
+          "slug": "zanj-yo",
+          "title": "Zanj yo",
+          "number": 25,
+          "ready": false
+        },
+        {
+          "id": "p3c06",
+          "slug": "liv-allah-yo",
+          "title": "Liv Allah yo",
+          "number": 26,
+          "ready": false
+        },
+        {
+          "id": "p3c07",
+          "slug": "mesaje-yo-ak-jezi",
+          "title": "Mesaje yo, ak Jezi",
+          "number": 27,
+          "ready": false
+        },
+        {
+          "id": "p3c08",
+          "slug": "denye-jou-a",
+          "title": "Dènye Jou a",
+          "number": 28,
+          "ready": false
+        },
+        {
+          "id": "p3c09",
+          "slug": "dekre-allah-viv-ak-lespwa",
+          "title": "Dekrè Allah: viv ak lespwa",
+          "number": 29,
+          "ready": false
+        }
+      ],
+      "number": 3
+    },
+    {
+      "title": "Ramadan, zakat ak Hajj",
+      "image": "part4.jpg",
+      "chapters": [
+        {
+          "id": "p4c01",
+          "slug": "kisa-ramadan-ye",
+          "title": "Kisa Ramadan ye?",
+          "number": 30,
+          "ready": false
+        },
+        {
+          "id": "p4c02",
+          "slug": "yon-jou-jen",
+          "title": "Yon jou jèn",
+          "number": 31,
+          "ready": false
+        },
+        {
+          "id": "p4c03",
+          "slug": "sa-ki-kase-jen-nan-ak-moun-ki-egzante",
+          "title": "Sa ki kase jèn nan, ak moun ki egzante",
+          "number": 32,
+          "ready": false
+        },
+        {
+          "id": "p4c04",
+          "slug": "fet-eid-al-fitr",
+          "title": "Fèt Eid al-Fitr",
+          "number": 33,
+          "ready": false
+        },
+        {
+          "id": "p4c05",
+          "slug": "jen-apre-ramadan",
+          "title": "Jèn apre Ramadan",
+          "number": 34,
+          "ready": false
+        },
+        {
+          "id": "p4c06",
+          "slug": "zakat-ak-charite",
+          "title": "Zakat ak charite",
+          "number": 35,
+          "ready": false
+        },
+        {
+          "id": "p4c07",
+          "slug": "hajj-ak-oumra",
+          "title": "Hajj ak Oumra",
+          "number": 36,
+          "ready": false
+        },
+        {
+          "id": "p4c08",
+          "slug": "fet-eid-al-adha",
+          "title": "Fèt Eid al-Adha",
+          "number": 37,
+          "ready": false
+        }
+      ],
+      "number": 4
+    },
+    {
+      "title": "Lavi chak jou",
+      "image": "part5.jpg",
+      "chapters": [
+        {
+          "id": "p5c01",
+          "slug": "reg-jeneral-la",
+          "title": "Règ jeneral la",
+          "number": 38,
+          "ready": false
+        },
+        {
+          "id": "p5c02",
+          "slug": "manje",
+          "title": "Manje",
+          "number": 39,
+          "ready": false
+        },
+        {
+          "id": "p5c03",
+          "slug": "alkol-ak-dwog",
+          "title": "Alkòl ak dwòg",
+          "number": 40,
+          "ready": false
+        },
+        {
+          "id": "p5c04",
+          "slug": "travay-ak-komes",
+          "title": "Travay ak komès",
+          "number": 41,
+          "ready": false
+        },
+        {
+          "id": "p5c05",
+          "slug": "entere-jwet-aza-ak-det",
+          "title": "Enterè, jwèt aza ak dèt",
+          "number": 42,
+          "ready": false
+        },
+        {
+          "id": "p5c06",
+          "slug": "rad-ak-pide",
+          "title": "Rad ak pidè",
+          "number": 43,
+          "ready": false
+        },
+        {
+          "id": "p5c07",
+          "slug": "pran-swen-ko-ou",
+          "title": "Pran swen kò ou",
+          "number": 44,
+          "ready": false
+        }
+      ],
+      "number": 5
+    },
+    {
+      "title": "Fanmi ak bon karaktè",
+      "image": "part6.jpg",
+      "chapters": [
+        {
+          "id": "p6c01",
+          "slug": "bon-karakte",
+          "title": "Bon karaktè",
+          "number": 45,
+          "ready": false
+        },
+        {
+          "id": "p6c02",
+          "slug": "manman-ak-papa",
+          "title": "Manman ak papa",
+          "number": 46,
+          "ready": false
+        },
+        {
+          "id": "p6c03",
+          "slug": "maryaj",
+          "title": "Maryaj",
+          "number": 47,
+          "ready": false
+        },
+        {
+          "id": "p6c04",
+          "slug": "gason-ak-fanm",
+          "title": "Gason ak fanm",
+          "number": 48,
+          "ready": false
+        },
+        {
+          "id": "p6c05",
+          "slug": "timoun-yo",
+          "title": "Timoun yo",
+          "number": 49,
+          "ready": false
+        },
+        {
+          "id": "p6c06",
+          "slug": "le-maryaj-la-gen-pwoblem",
+          "title": "Lè maryaj la gen pwoblèm",
+          "number": 50,
+          "ready": false
+        },
+        {
+          "id": "p6c07",
+          "slug": "vwazen-ak-kominote",
+          "title": "Vwazen ak kominote",
+          "number": 51,
+          "ready": false
+        },
+        {
+          "id": "p6c08",
+          "slug": "pataje-islam-epi-kontinye",
+          "title": "Pataje Islam, epi kontinye",
+          "number": 52,
+          "ready": false
+        }
+      ],
+      "number": 6
+    },
+    {
+      "title": "Pou chak jou",
+      "image": null,
+      "chapters": [
+        {
+          "id": "fich",
+          "slug": "fich-priye",
+          "title": "Fich priyè",
+          "number": null,
+          "ready": false
+        },
+        {
+          "id": "chakjou",
+          "slug": "pawol-pou-chak-jou",
+          "title": "Pawòl pou chak jou",
+          "number": null,
+          "ready": false
+        },
+        {
+          "id": "glos",
+          "slug": "ti-diksyone",
+          "title": "Ti diksyonè",
+          "number": null,
+          "ready": false
+        },
+        {
+          "id": "sous",
+          "slug": "sous-yo",
+          "title": "Sous yo",
+          "number": null,
+          "ready": false
+        }
+      ],
+      "number": null
+    }
+  ]
+}

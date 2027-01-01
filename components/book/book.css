@@ -1,0 +1,109 @@
+/* Text of a book chapter. The class names come from the book's own build. */
+.book-body {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--color-ink);
+}
+.book-body p { margin: 0 0 1rem; }
+.book-body h2 {
+  margin: 2.25rem 0 0.75rem;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  font-weight: 800;
+  color: var(--color-royal-900);
+  text-wrap: balance;
+}
+.book-body h3 {
+  margin: 1.5rem 0 0.4rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-royal-900);
+}
+.book-body ul,
+.book-body ol { margin: 0 0 1.1rem; padding-left: 1.5rem; }
+.book-body ul { list-style: disc; }
+.book-body ol { list-style: decimal; }
+.book-body li { margin-bottom: 0.4rem; }
+.book-body li::marker { color: var(--color-gold-600); font-weight: 700; }
+.book-body a { color: var(--color-royal); text-decoration: underline; text-underline-offset: 3px; }
+.book-body .ref { font-size: 0.875rem; color: var(--color-muted); }
+.book-body .saw { font-family: var(--font-book-arabic), serif; line-height: 0; font-size: 1.1em; }
+.book-body .k { display: block; margin-bottom: 0.25rem; font-family: var(--font-display); font-weight: 800; color: var(--color-royal); }
+
+.book-body .main {
+  margin: 0 0 1.5rem;
+  padding: 1.1rem 1.35rem;
+  border-left: 4px solid var(--color-gold);
+  border-radius: 0.5rem;
+  background: var(--color-royal-50);
+  font-size: 1.15rem;
+  line-height: 1.55;
+}
+
+/* Quran verses, like the verse cards in the articles */
+.book-body div.q:not(.ar) {
+  margin: 1.5rem 0;
+  padding: 1.1rem 1.35rem;
+  border-radius: 0.5rem;
+  background: linear-gradient(110deg, #f7f1da, #fffdf7);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-gold) 25%, transparent);
+}
+.book-body .ar {
+  font-family: var(--font-book-arabic), serif;
+  font-size: 1.65rem;
+  line-height: 1.9;
+  text-align: right;
+  color: var(--color-royal-900);
+}
+.book-body .ar.q { font-family: var(--font-book-quran), var(--font-book-arabic), serif; line-height: 2.3; }
+.book-body .cr { font-weight: 600; }
+.book-body .src { margin-top: 0.35rem; text-align: right; font-size: 0.875rem; font-weight: 800; color: #7d5a18; }
+
+/* Words to say: Arabic, pronunciation, meaning */
+.book-body .say { margin: 1.25rem 0; padding: 0.75rem 1.35rem 1rem; border-radius: 0.5rem; background: var(--color-royal-50); }
+.book-body .lab,
+.book-body .tr { font-weight: 700; color: var(--color-royal); }
+.book-body .times { float: left; margin-top: 0.6rem; padding: 0 0.7rem; border-radius: 1rem; background: var(--color-royal); color: #fff; font-size: 0.875rem; font-weight: 700; }
+.book-body .surah { margin: 1.25rem 0 1.5rem; padding: 0 1.35rem 0.4rem; overflow: hidden; border-radius: 0.5rem; background: #fffdf7; box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-gold) 35%, transparent); }
+.book-body .st { margin: 0 -1.35rem 0.25rem; padding: 0.5rem 1.35rem; background: var(--color-royal); color: #fff; font-family: var(--font-display); font-weight: 800; }
+.book-body .ay { padding: 0.35rem 0 0.8rem; border-top: 1px solid color-mix(in srgb, var(--color-gold) 40%, transparent); }
+.book-body .st + .ay { border-top: 0; }
+.book-body .no { float: left; min-width: 1.75rem; height: 1.75rem; margin-top: 1rem; border-radius: 999px; background: var(--color-gold); color: var(--color-royal-900); font-size: 0.9rem; font-weight: 800; line-height: 1.75rem; text-align: center; }
+
+.book-body .figure { margin: 1.25rem 0 1.5rem; }
+.book-body .figure img { display: block; width: 100%; height: auto; border-radius: 0.5rem; background: var(--color-royal-50); }
+.book-body .cap { padding-top: 0.5rem; font-size: 0.95rem; line-height: 1.5; color: var(--color-muted); }
+.book-body .tip { margin: 1.25rem 0; padding: 0.8rem 1.35rem 1rem; border: 2px dashed var(--color-gold); border-radius: 0.5rem; }
+
+.book-body .tb { margin: 1.1rem 0 1.5rem; overflow-x: auto; }
+.book-body table { width: 100%; border-collapse: collapse; font-size: 0.975rem; line-height: 1.45; }
+.book-body th { background: var(--color-royal); color: #fff; text-align: left; }
+.book-body th,
+.book-body td { padding: 0.6rem 0.75rem; vertical-align: top; }
+.book-body td { border-bottom: 1px solid var(--color-border); }
+
+.book-body .ends { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; margin-top: 2rem; }
+.book-body .tasks,
+.book-body .quiz { padding: 1.1rem 1.35rem 0.6rem; border-radius: 0.5rem; }
+.book-body .tasks { background: var(--color-cream); }
+.book-body .quiz { border: 1.5px solid color-mix(in srgb, var(--color-royal) 25%, transparent); }
+.book-body .tasks .k,
+.book-body .quiz .k { margin-bottom: 0.6rem; font-size: 1.15rem; }
+.book-body .tasks ul { padding: 0; list-style: none; }
+.book-body .tasks label { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; min-height: 2.75rem; cursor: pointer; }
+.book-body .tasks input { width: 1.4rem; height: 1.4rem; margin-top: 0.2rem; accent-color: var(--color-royal); }
+
+.book-body .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: 0.9rem; }
+.book-body .cd { overflow: hidden; border: 1px solid var(--color-border); border-radius: 0.5rem; background: #fff; }
+.book-body .cd .figure { margin: 0; }
+.book-body .cd img { border-radius: 0; }
+.book-body .ct { padding: 0.6rem 0.85rem 0.8rem; line-height: 1.45; }
+.book-body .ct .ar { font-size: 1.4rem; }
+.book-body .gl > div { padding: 0.6rem 0; border-bottom: 1px solid var(--color-border); }
+.book-body dt { font-weight: 800; color: var(--color-royal); }
+
+@media (max-width: 640px) {
+  .book-body th,
+  .book-body td { padding: 0.5rem 0.45rem; }
+  .book-body table { font-size: 0.9rem; }
+}

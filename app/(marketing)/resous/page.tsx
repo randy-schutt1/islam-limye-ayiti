@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { getCategories, getFaqItems } from "@/lib/content";
 import { getPamphlets } from "@/lib/content/pamphlets-store";
+import { getBooks } from "@/lib/content/books-store";
+import { BookBanner } from "@/components/book/book-banner";
 import { FaqList } from "@/components/marketing/faq-list";
 import { PamphletDownloads } from "@/components/marketing/pamphlet-downloads";
 import { Button } from "@/components/ui/button";
@@ -24,10 +26,11 @@ export const metadata = buildMetadata({
 });
 
 export default async function ResousPage() {
-  const [faqs, categories, pamphlets] = await Promise.all([
+  const [faqs, categories, pamphlets, books] = await Promise.all([
     getFaqItems(),
     getCategories(),
     getPamphlets(),
+    getBooks(),
   ]);
 
   return (
@@ -47,6 +50,9 @@ export default async function ResousPage() {
         </div>
       </section>
 
+      {books.map((book) => (
+        <BookBanner key={book.slug} book={book} />
+      ))}
       {pamphlets.length > 0 && <PamphletDownloads pamphlets={pamphlets} />}
 
       <section className="mx-auto max-w-6xl px-6 py-16 md:py-20">
